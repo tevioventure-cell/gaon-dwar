@@ -486,3 +486,9 @@ footer.site{padding:26px 0 18px;font-size:14px}footer.site .cols{grid-template-c
 @media(max-width:800px){.grp .pcards{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}.grp .pcard img{aspect-ratio:4/3!important;object-position:50% 12%}.pcard p{font-size:13px}footer.site li a{padding:6px 0}dd,dd a,.card .more{overflow-wrap:anywhere;min-width:0}.pgrid .big{line-height:1.25}}
 @media(min-width:375px) and (max-width:640px){.pgrid em{font-size:12px}}
 @media(min-width:801px){section{padding:84px 0}body{font-size:16px}.h2,h2{font-size:clamp(28px,2.9vw,40px)}.pagehead h1{font-size:clamp(38px,4.4vw,60px)}.phero h1{font-size:clamp(36px,4.2vw,58px)}.lamp h1{font-size:clamp(40px,4.6vw,66px)}.pagehead{padding-top:60px!important;padding-bottom:40px!important}.lamp p,.feature p,.ask p,.lead,.lede{font-size:17.5px}.steps p,.lists li,.care li{font-size:17px}.prod p{font-size:15.5px;line-height:1.6}.prod .pk,.prod .use{font-size:15px}.feature .sm,.sm{font-size:14.5px}.item span,.gcard b{font-size:16.5px}.ask{padding:72px 0}footer.site{padding-top:60px;font-size:15px}}
+/* traditions cards */
+.pillars{gap:28px!important}.pil,.pil.b{background:none!important;color:var(--kajal)!important;border:0!important;padding:0!important;min-height:0!important;gap:4px!important}
+.pil img{width:100%;aspect-ratio:16/10;object-fit:cover;margin-bottom:12px}.pil h3,.pil.a h3,.pil.b h3,.pil.c h3{color:var(--kajal)!important;font-size:25px!important;line-height:1.35!important}.pil p{color:#4b433c}.pil .tl{align-self:flex-start;margin-top:6px;font-weight:500}
+.pil .tag{margin-top:8px!important;border-radius:0!important;letter-spacing:0!important;font-weight:500!important;color:var(--mitti-ink)}
+@media(max-width:800px){.pillars{gap:22px!important}.pil img{aspect-ratio:16/8.5;margin-bottom:8px}.pil h3,.pil.a h3,.pil.b h3,.pil.c h3{font-size:20px!important}.pil .tl{font-size:15px;padding:8px 0;margin-top:0}}
+.page-paper .ln{opacity:1!important}.page-paper{border-radius:0}
