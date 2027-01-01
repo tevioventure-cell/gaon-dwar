@@ -57,3 +57,6 @@ Applies to every page of gaondwar.in, and to every new page.
 - Where "GaonDwar" stands in a heading, show the real logo in the painted plaque (`.gdl`).
 - Sections melt into each other: no hard lines. No idle space: section padding 34 to 46px on desktop, photos cropped to what matters.
 - Navagraha: nine-square mandal order, Surya in the centre, east at the top, with mantra and samidha in each square.
+- Desktop menu: text only, with a half mandala over the word and a Maithili border under it (`folk.py`). No photos in the menu.
+- Buttons change colour on hover: sindoor turns kesariya, light ones turn sindoor, light ones on dark turn haldi.
+- Mother and daughter are shown as a Maithili drawing (`maabeti.py`), not by photo.
