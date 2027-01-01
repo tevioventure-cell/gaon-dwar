@@ -827,12 +827,14 @@ mask-image:linear-gradient(90deg,transparent,#000 var(--f),#000 calc(100% - var(
 @media(max-width:800px){.gcards{display:flex!important;overflow-x:auto;gap:10px!important;margin:0 -16px;padding:0 16px 4px;scrollbar-width:none}.gcards::-webkit-scrollbar{display:none}.gcards .gcard{flex:0 0 132px}}
 /* desktop menu: a small lit arch over every name */
 @media(min-width:1021px){header.site .nav{min-height:92px}header.site .menu{gap:20px;align-items:flex-end}
-header.site .menu>a{display:inline-flex;flex-direction:column;align-items:center;gap:1px;padding:0 2px;border:0!important;font:400 18px/1.35 'Tiro',serif;color:#3b211b;white-space:nowrap}
-header.site .menu>a::before{content:"";width:58px;height:25px;background:url(mukut.svg) 50% 100%/contain no-repeat;transition:transform .25s}
-header.site .menu>a::after{content:"";position:static;transform:none;opacity:1;display:block;width:100%;min-width:56px;height:8px;margin-top:2px;background:url(patti.svg) 50% 0/11.2px 8px repeat-x}
+header.site .menu>a{position:relative;display:inline-block;margin-top:30px;padding:9px 15px;border:0!important;background:none;font:400 18px/1.35 'Tiro',serif;color:#3b211b;white-space:nowrap}
+header.site .menu>a::before{content:"";position:absolute;inset:0;border:9px solid transparent;border-image:url(bel-neel.svg) 12 round;opacity:0;transform:scale(.94,.82);transition:opacity .2s,transform .25s;pointer-events:none}
+header.site .menu>a::after{content:"";position:absolute;left:50%;right:auto;top:auto;bottom:calc(100% - 4px);width:69px;height:37px;margin:0;opacity:0;background:var(--mn) 50% 100%/contain no-repeat;transform:translateX(-50%) scaleY(.2);transform-origin:50% 100%;transition:opacity .2s,transform .28s;pointer-events:none}
+header.site .menu>a[aria-current]{color:#7A1E1A}header.site .menu>a:hover,header.site .menu>a:focus-visible{color:#173A7A;outline:0}
+header.site .menu>a:is(:hover,:focus-visible,[aria-current])::before{opacity:1;transform:none}header.site .menu>a:is(:hover,:focus-visible,[aria-current])::after{opacity:1;transform:translateX(-50%)}
+header.site .menu>a[aria-current]:not(:hover)::before{border-image-source:url(bel-on.svg)}header.site .menu>a[aria-current]:not(:hover)::after{background-image:var(--mo)}
 header.site .menu>a[href*="parampara"],header.site .menu>a[href*="contact"],header.site .menu>a[href*="acharya"]{display:none}
-header.site .menu>a:hover,header.site .menu>a[aria-current]{color:#7A1E1A}header.site .menu>a[aria-current]{font-weight:600}
-header.site .menu>a[aria-current]{font-weight:400!important}header.site .menu>a:hover::before,header.site .menu>a[aria-current]::before{background-image:url(mukut-on.svg)}header.site .menu>a:hover::after,header.site .menu>a[aria-current]::after{background-image:url(patti-on.svg)}header.site .nav{min-height:84px}header.site .menu{gap:24px}}
+header.site .menu>a[aria-current]{font-weight:400!important}header.site .nav{min-height:92px}header.site .menu{gap:4px;align-items:center;margin-left:-15px}}
 
 /* calmer joins: no hard line where one section ends and the next begins; less empty space under the first buttons */
 @media(min-width:801px){.pj .phero{min-height:0!important;padding-top:26px!important;padding-bottom:58px!important}.melt.person{min-height:0!important}.melt.person .wrap{padding-top:48px;padding-bottom:70px}
@@ -847,7 +849,7 @@ main>section:first-child:not(.lamp),.pj>.band,main>.band,main>.pagehead.calm{-we
 .grp{-webkit-mask-image:none!important;mask-image:none!important}.grp:nth-of-type(even){background:linear-gradient(180deg,#fff,#FCF3E1 var(--jn),#FCF3E1 calc(100% - var(--jn)),#fff)!important}
 @media(max-width:800px){.grp{padding-top:22px!important;padding-bottom:22px!important}}
 main>.pagehead.tool,main>.band:has(.tool),.band:has(>.tool){-webkit-mask-image:none!important;mask-image:none!important}
-@media(min-width:1021px){body:has(.calm.tool) header.site .nav{min-height:66px}body:has(.calm.tool) header.site .menu>a{font-size:16px;line-height:1.3}body:has(.calm.tool) header.site .menu>a::before{width:44px;height:19px}body:has(.calm.tool) header.site .menu>a::after{height:7px;margin-top:1px}}
+@media(min-width:1021px){body:has(.calm.tool) header.site .nav{min-height:72px}body:has(.calm.tool) header.site .menu>a{font-size:16px;line-height:1.25;padding:8px 13px;margin-top:25px}body:has(.calm.tool) header.site .menu>a::before{border-width:7px}body:has(.calm.tool) header.site .menu>a::after{width:54px;height:29px}body:has(.calm.tool) header.site .menu{margin-left:-13px}}
 /* logo plaque: cusped, painted border */
 .gdl{width:190px;height:96px;border:0;border-radius:0;box-shadow:none;background:url(gaondwar-logo.svg) 50% 62%/112px auto no-repeat,url(plaque.svg) 50%/contain no-repeat;filter:drop-shadow(0 6px 8px rgba(122,62,16,.25))}
 @media(max-width:800px){.gdl{width:138px;height:70px;background-size:80px auto,contain}}@media(max-width:350px){.gdl{width:118px;height:60px;background-size:68px auto,contain}}
@@ -885,6 +887,8 @@ main .btn.ghost:hover,main .btn.light:hover{background:#7A1E1A!important;border-
 .ahero .btn.light:hover,.lamp .btn.light:hover,.days .btn.light:hover,section:has(>.wrap>.mans) .btn.light:hover,.melt.dark .btn:hover{background:#F2B632!important;border-color:#F2B632!important;color:#4A1410!important}
 .nav-wa:hover{color:#C4510C}}
 main .btn:active{transform:translateY(1px)}
-@media(min-width:1021px) and (max-width:1200px){header.site .menu{gap:13px}header.site .menu>a{font-size:16px}header.site .menu>a::before{width:46px}header.site .menu>a::after{min-width:46px}}
+@media(min-width:1021px) and (max-width:1200px){header.site .menu{gap:0}header.site .menu>a{font-size:16px;padding:9px 11px}header.site .menu>a::before{border-width:7px}}
 @media(hover:hover){main .pd-do button:hover,main .ado button:hover,main .asize button:hover,main .pmonths~button:hover,main .ychips button:not(.on):not([aria-pressed="true"]):not([aria-selected="true"]):hover{background:#7A1E1A!important;border-color:#7A1E1A!important;color:#fff!important}
 main .pmonths button:not(.on):not([aria-pressed="true"]):hover{background:#FFE9C2!important;color:#7A1E1A!important}}
+
+@media(min-width:1021px){.menu>a[href*="puja/"]{--mn:url(mc-puja-neel.svg);--mo:url(mc-puja-on.svg)}.menu>a[href*="panchang/"]{--mn:url(mc-panchang-neel.svg);--mo:url(mc-panchang-on.svg)}.menu>a[href*="aarti/"]{--mn:url(mc-aarti-neel.svg);--mo:url(mc-aarti-on.svg)}.menu>a[href*="samagri/"]{--mn:url(mc-samagri-neel.svg);--mo:url(mc-samagri-on.svg)}.menu>a[href*="about/"]{--mn:url(mc-about-neel.svg);--mo:url(mc-about-on.svg)}}
