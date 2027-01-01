@@ -60,3 +60,7 @@ Applies to every page of gaondwar.in, and to every new page.
 - Desktop menu: plain text. On hover a Maithili frame appears around the word with its own small drawing on top (`chitra.py`: kalash, sun and moon, diya, samagri jar, peacocks at the door) in neel (indigo) and haldi; the open page keeps the same frame in sindoor (`folk.py`). No photos in the menu.
 - Buttons change colour on hover: sindoor turns kesariya, light ones turn sindoor, light ones on dark turn haldi.
 - Mother and daughter are shown as a Maithili drawing (`maabeti.py`), not by photo.
+- Product photos sit in a painted bel frame with puja drawings in the corners (`bel.py`), colour by product. Deity paintings keep soft edges.
+- The painted toran (triangles and hanging petals, `toran-patti.svg`) runs under the header and over the footer.
+- No plain divider lines: use the vines `lata.svg` (main), `lata-s.svg` (lists), `lata-l.svg` and `lata-ls.svg` (dark ground). Only the calendar grid keeps thin lines, for reading.
+- Where no honest photo exists, draw the scene in Maithili style (`vrat.py`, `gaon.py`), not a stock photo.
