@@ -73,3 +73,8 @@ Applies to every page of gaondwar.in, and to every new page.
 - The thread stays thin and light: about 5px under the header, 3 to 4px elsewhere, under 2px in lists, in soft red, orange and haldi.
 - SEO and AI answers (`seo.py`, run last): every page needs its own title with the Roman spelling people type, a description, a canonical, and structured data built only from text the page shows. New pages go into sitemap.xml and llms.txt by themselves.
 - Product buttons in a row sit on one line.
+- Every round photo (steps, grahas) has a kalawa tied round it with a small knot and two loose ends (`gola-1..4.svg`); the thread between beads hangs, never straight.
+- New pages (rahu-kaal, gyan, holidays) follow the same rules: melting first section, photo beads for steps, kalawa frames on cards, thread lines in lists and tables. Long daily tables use soft row tint, no ruled lines.
+- Articles in /gyan/ are in our own words, signed GaonDwar, and never say Acharya ji has checked them unless he has.
+- Holidays: only from a notified government list, with its order number under the list.
+- No "coming soon" labels. Products are listed normally, with the WhatsApp question as the button.

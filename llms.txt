@@ -35,6 +35,19 @@
 - [नवग्रह जाप: कब, कैसे और क्या सामग्री](https://gaondwar.in/anushthan/navagraha-jaap/): सूर्य से केतु तक नौ ग्रहों के मंत्रों का जाप, नवग्रह पूजन और हवन के साथ। कब कराएँ, कैसे होता है और क्या सामग्री चाहिए।
 - [यज्ञ और दूसरे अनुष्ठान: कब, कैसे और क्या सामग्री](https://gaondwar.in/anushthan/yagya/): सभी प्रकार के यज्ञ और धार्मिक अनुष्ठान, परिवार की ज़रूरत और परम्परा के अनुसार। कब कराएँ, कैसे होता है और क्या सामग्री चाहिए।
 
+## ज्ञान और राहुकाल (vrat katha, mantra, Rahu Kaal)
+
+- [ज्ञान: व्रत कथा, मंत्र, पूजा सामग्री (Vrat Katha, Mantra)](https://gaondwar.in/gyan/): व्रत कथा, मंत्रों के अर्थ, पूजा सामग्री की सूची और राहुकाल, सरल हिंदी में। Vrat katha, mantra meanings and puja lists.
+- [करवा चौथ व्रत कथा (Karwa Chauth Vrat Katha) 2027: वीरावती और करवा की कथा](https://gaondwar.in/gyan/karwa-chauth-vrat-katha/): करवा चौथ की दोनों प्रचलित कथाएँ सरल हिंदी में: सात भाइयों की बहन वीरावती, और करवा व मगरमच्छ। कथा कब और कैसे सुनें, 15 शहरों में चाँद निकलने का समय, 18 अक्टूबर 2027।
+- [नवग्रह मंत्र हिंदी अर्थ सहित (Navagraha Mantra, Stotra)](https://gaondwar.in/gyan/navagraha-mantra/): नवग्रह स्तोत्र के नौ श्लोक, हर एक का सरल हिंदी अर्थ, वार और छोटा नाम मंत्र। Navagraha mantra for Surya, Chandra, Mangal, Budh, Guru, Shukra, Shani, Rahu, Ketu.
+- [नवरात्रि पूजा सामग्री लिस्ट 2027 (Navratri Puja Samagri List)](https://gaondwar.in/gyan/navratri-puja-samagri-list/): नवरात्रि की पूरी सामग्री सूची: घटस्थापना, रोज़ की पूजा, माँ का शृंगार, हवन और कन्या पूजन। टिक करें, प्रिंट करें। चैत्र 7 अप्रैल और शारदीय नवरात्रि 30 सितंबर 2027 से।
+- [आज का राहुकाल बेंगलुरु 2027 (Rahu Kaal Today Bengaluru)](https://gaondwar.in/rahu-kaal/bengaluru/): बेंगलुरु में आज का राहुकाल कब से कब तक है, सूर्योदय और सूर्यास्त के साथ। Rahu Kaal time in Bengaluru for every day of 2027, month by month.
+- [आज का राहुकाल दिल्ली 2027 (Rahu Kaal Today Delhi)](https://gaondwar.in/rahu-kaal/delhi/): दिल्ली में आज का राहुकाल कब से कब तक है, सूर्योदय और सूर्यास्त के साथ। Rahu Kaal time in Delhi for every day of 2027, month by month.
+- [राहुकाल 2027: आज का समय शहर के हिसाब से (Rahu Kaal Today)](https://gaondwar.in/rahu-kaal/): दिल्ली, नोएडा, लखनऊ, मुंबई और बेंगलुरु का राहुकाल, 2027 के हर दिन के लिए, और उसे निकालने का तरीका। Rahu Kaal time by city.
+- [आज का राहुकाल लखनऊ 2027 (Rahu Kaal Today Lucknow)](https://gaondwar.in/rahu-kaal/lucknow/): लखनऊ में आज का राहुकाल कब से कब तक है, सूर्योदय और सूर्यास्त के साथ। Rahu Kaal time in Lucknow for every day of 2027, month by month.
+- [आज का राहुकाल मुंबई 2027 (Rahu Kaal Today Mumbai)](https://gaondwar.in/rahu-kaal/mumbai/): मुंबई में आज का राहुकाल कब से कब तक है, सूर्योदय और सूर्यास्त के साथ। Rahu Kaal time in Mumbai for every day of 2027, month by month.
+- [आज का राहुकाल नोएडा 2027 (Rahu Kaal Today Noida)](https://gaondwar.in/rahu-kaal/noida/): नोएडा में आज का राहुकाल कब से कब तक है, सूर्योदय और सूर्यास्त के साथ। Rahu Kaal time in Noida for every day of 2027, month by month.
+
 ## पंचांग, आरती, सामग्री (panchang, aarti, samagri)
 
 - [आरती संग्रह: गणेश, विष्णु, लक्ष्मी, शिव, दुर्गा, हनुमान](https://gaondwar.in/aarti/): गणेश, विष्णु (ॐ जय जगदीश हरे), लक्ष्मी, शिव, दुर्गा और हनुमान जी की आरती, बड़े हिंदी अक्षरों में।
