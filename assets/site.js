@@ -29,6 +29,10 @@
   var saved=null;try{saved=localStorage.getItem('gd-lang');}catch(e){}
   if(saved==='en')applyLang('en',false);
 
+  /* today's tile in the weekday strip */
+  var td=document.querySelector('.vaar[data-day="'+new Date().getDay()+'"]');
+  if(td){td.classList.add('today');td.setAttribute('aria-current','date');}
+
   /* mobile menu */
   var bg=document.querySelector('.burger'), menu=document.getElementById('menu');
   if(bg&&menu){
