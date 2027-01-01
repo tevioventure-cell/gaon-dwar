@@ -742,5 +742,17 @@ html[lang=en] .mm-aaj b{font-size:19px}
 .menu .mm-ln a[aria-current]{color:#C4510C}
 }
 @media(max-width:350px){.mm-dev img{width:50px;height:50px}.menu .mm-tl a{font-size:16px}.mm-tl span{padding:0 7px 8px}.menu .mm-ach b{font-size:18px}}
+@media(min-width:500px) and (max-width:800px){.melt.person>img,.melt.left>img[src*="acharya"]{height:min(78vw,600px)!important;object-position:50% 0!important}}
+@media(max-width:1020px){.menu .mm-ach img{object-position:50% 0}}
 
 @media(max-width:1020px){.btn.wa[data-en="Send a message"]{width:auto;min-width:0;padding-left:26px;padding-right:28px;justify-self:start;align-self:flex-start;flex:0 0 auto}}
+
+/* soft photos: round corners and edges that dissolve into the page */
+.pj-card>img,.pcard>img,.gcard>img,.art>img,.item>img,.prod>img,.kit>img,.pil img,.ap>img,.feature .wrap>img{
+--f:clamp(7px,5.5%,20px);border-radius:clamp(14px,9%,30px);
+-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--f),#000 calc(100% - var(--f)),transparent),linear-gradient(180deg,transparent,#000 var(--f),#000 calc(100% - var(--f)),transparent);
+mask-image:linear-gradient(90deg,transparent,#000 var(--f),#000 calc(100% - var(--f)),transparent),linear-gradient(180deg,transparent,#000 var(--f),#000 calc(100% - var(--f)),transparent);
+-webkit-mask-composite:source-in;mask-composite:intersect}
+.pd-p img{border-radius:9px}
+.lamp img{-webkit-mask-image:linear-gradient(180deg,#000 84%,transparent);mask-image:linear-gradient(180deg,#000 84%,transparent)}
+@media print{.pj-card>img,.pcard>img,.gcard>img{-webkit-mask-image:none;mask-image:none}}

@@ -46,3 +46,6 @@ Applies to every page of gaondwar.in, and to every new page.
 ## Facts
 - No claim without a source. Anything Acharya ji has not checked is described as the usual practice.
 - Mrityunjay jaap: always say it is a prayer, not a replacement for treatment.
+
+- Photos never have sharp edges: cards get round corners with edges that dissolve into the page (soft.css); large photos melt into the background.
+- WhatsApp buttons show the logo and a short label, never the number.
