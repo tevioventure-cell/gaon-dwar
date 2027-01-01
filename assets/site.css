@@ -208,3 +208,11 @@ a.pcard:hover{border-color:var(--ac)}
 .ask p{margin:0 0 22px}.ask .ctas{justify-content:flex-start}
 @media(max-width:800px){.toran{height:44px;background-size:176px 44px}.phero img{max-height:440px}.ask .wrap{grid-template-columns:minmax(0,1fr);gap:22px}.aa{grid-template-columns:minmax(0,1fr);padding:18px 18px 28px;gap:18px}.aa img{width:100%;max-height:420px;object-fit:cover;object-position:50% 15%}}
 @media(max-width:560px){.pcard img{width:128px;min-height:128px;object-fit:cover}}
+
+/* whatsapp logo */
+.nav-wa{display:inline-flex!important;align-items:center;justify-content:center;width:44px;height:44px;padding:0!important;border-radius:50%;background:#25D366;flex:none}
+.nav-wa:hover{background:#1DB954}
+.nav-wa::before,a.wa::before{content:"";flex:none;width:1.3em;height:1.3em;background:currentColor;-webkit-mask:url(whatsapp.svg) center/contain no-repeat;mask:url(whatsapp.svg) center/contain no-repeat}
+.nav-wa::before{width:25px;height:25px}
+a.wa{display:inline-flex;align-items:center;gap:9px}
+footer a.wa::before{background:#25D366}
