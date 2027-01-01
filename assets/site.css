@@ -657,3 +657,30 @@ header.site .lang{height:26px!important;min-height:0!important;position:relative
 header.site .lang span{min-width:27px!important;padding:0 6px!important;font-size:12px!important;border-radius:0}
 header.site .lang .l-hi{border-radius:12px 0 0 12px!important}header.site .lang .l-en{border-radius:0 12px 12px 0!important}
 header.site .lang::after{content:"";position:absolute;inset:-10px -6px}
+/* ---- kram: eight beads on a kalawa thread ---- */
+#kram{background:linear-gradient(180deg,#FFF3DC,#FFE3B0)}
+.kram{--t:repeating-linear-gradient(118deg,#B3201A 0 9px,#F2B632 9px 14px,#B3201A 14px 20px,#E8721C 20px 24px);display:grid;grid-template-columns:3fr 3fr 2fr;margin-top:34px}
+.kp>h3{font-size:25px;color:var(--geru);text-align:center;margin:0 0 20px}.kp ol{list-style:none;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));margin:0;padding:0;position:relative}
+.kp ol::before{content:"";position:absolute;left:0;right:0;top:55px;height:6px;background:var(--t)}.kp:first-child ol::before{left:calc(50%/var(--n));border-radius:3px 0 0 3px}.kp:last-child ol::before{right:calc(50%/var(--n));border-radius:0 3px 3px 0}
+.kp li{position:relative;text-align:center;padding:0 9px}.kb{position:relative;display:flex;align-items:center;justify-content:center;width:116px;height:116px;margin:0 auto;border-radius:50%;background:#fff;border:3px solid #EFB94A;box-shadow:0 0 0 5px #FFF1D2}
+.kb svg{width:72px;height:72px;fill:none;stroke:#7A1E1A;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.kb .f{fill:#F6D08A}.kb .o{fill:#F08A24}.kb .y{fill:#FFD95E}.kb .w{fill:#BFE0E6}.kb .p{fill:#F4A6B8}.kb .c{fill:#FFF8E8}.kb .r{stroke:#C4510C}.kb text{font:20px Tiro,serif;fill:#B3201A;stroke:none}
+.kb i{position:absolute;left:50%;bottom:-15px;transform:translateX(-50%);width:30px;height:30px;border-radius:50%;background:var(--geru);color:#fff;font:600 16px/30px Mukta,sans-serif;text-align:center}
+.kp h4{font-family:Tiro,serif;font-weight:400;font-size:22px;line-height:1.3;margin:26px 0 4px}.kp p{font-size:15px;line-height:1.55;color:#3b2a22;margin:0}
+@media(max-width:1020px){.kram{display:block;margin-top:14px}.kp>h3{text-align:left;font-size:20px;margin:0;padding:14px 0 10px 92px}.kp:first-child>h3{padding-top:0}.kp{position:relative}.kp::before{content:"";position:absolute;left:35px;top:0;bottom:0;width:6px;background:repeating-linear-gradient(28deg,#B3201A 0 9px,#F2B632 9px 14px,#B3201A 14px 20px,#E8721C 20px 24px)}.kp:first-child::before{top:50px}.kp:last-child::before{bottom:40px}.kp ol{display:block}.kp ol::before{display:none}
+.kp li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px;align-items:center;text-align:left;padding:7px 0}.kb{width:76px;height:76px;margin:0;border-width:2px;box-shadow:0 0 0 3px #FFF1D2}.kb svg{width:48px;height:48px}.kb i{left:auto;right:-5px;bottom:-3px;transform:none;width:24px;height:24px;font-size:13px;line-height:24px}.kp h4{font-size:19px;margin:0 0 1px}.kp p{font-size:14.5px;line-height:1.5}}
+@media(max-width:1180px) and (min-width:1021px){.kb{width:92px;height:92px;border-width:2px}.kb svg{width:58px;height:58px}.kp ol::before{top:43px}.kp p{font-size:14px}}
+/* ---- year of festivals: twelve small calendar leaves ---- */
+.yl{background:linear-gradient(180deg,#FFF3DC,#FFE3B0)!important;border-top:0}
+.ychips{gap:6px;margin:4px 0 22px}.ychips button{min-height:36px;padding:0 14px;font-size:14.5px;border-color:#E3B768}
+.ylist{columns:4;column-gap:18px;position:relative}.ymon{background:#fff;border-radius:10px;overflow:hidden;margin:0 0 18px;break-inside:avoid;display:inline-block;width:100%}
+.ymon h3{background:var(--geru);color:#fff;font-size:20px;line-height:1.3;margin:0;padding:7px 14px 8px;border-bottom:4px solid #F2B632}.ymon ul{border:0;padding:2px 0 4px}
+.ymon li{display:block;padding:0;border-bottom:1px solid #F6E6C6}.ymon li:last-child{border:0}
+.ymon summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:30px minmax(0,1fr) 34px;gap:10px;align-items:center;padding:6px 12px;min-height:46px}.ymon summary::-webkit-details-marker{display:none}
+.ymon summary b{font-family:Tiro,serif;font-weight:400;font-size:25px;line-height:1;color:var(--geru);text-align:center}.ys strong{display:block;font-size:15px;line-height:1.3;font-weight:500}.ys small{display:block;font-size:12px;line-height:1.3;color:var(--mitti-ink)}
+.ymon summary img{width:34px;height:34px;border-radius:50%;border:1.5px solid #EFB94A;object-fit:cover}.ymon summary:hover{background:#FFF8E8}.ymon details[open]{background:#FFF8E8}
+.ymon details>div{padding:0 12px 10px 52px;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}.ymon details p{width:100%;font-size:13.5px;line-height:1.5;color:#4b433c;margin:0}.ymon details a{min-height:30px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.ymon .past summary{opacity:.62}.ymon .nx summary{background:#FFD98F}.ymon .nx summary b{color:#fff;background:var(--geru);border-radius:50%;width:34px;height:34px;margin-left:-2px;font-size:19px;line-height:34px}
+@media(max-width:1120px){.ylist{columns:3}}
+@media(max-width:800px){.ychips{margin:4px -16px 12px}.ylist{columns:auto;display:flex;gap:12px;overflow-x:auto;align-items:flex-start;scroll-snap-type:x proximity;scroll-padding-left:16px;margin:0 -16px;padding:0 16px 6px;scrollbar-width:none}.ylist::-webkit-scrollbar{display:none}.ymon{flex:0 0 min(82vw,310px);margin:0;scroll-snap-align:start}.ymon h3{font-size:19px;margin:0}.ymon li{padding:0}}
+@media(max-width:800px){.ylist{overflow-y:hidden;transition:height .2s}}
+@media(prefers-reduced-motion:reduce){.ylist{transition:none}}

@@ -94,7 +94,17 @@ function filters(){
   var L=document.querySelector('.ylist');function f(k){L.setAttribute('data-show',k);
     [].forEach.call(L.querySelectorAll('li'),function(x){var c=x.dataset.c;x.hidden=!(k==='all'||c===k||(k==='big'&&c==='t'));});
     [].forEach.call(L.querySelectorAll('.ymon'),function(m){m.hidden=!m.querySelector('li:not([hidden])');});
-    [].forEach.call(document.querySelectorAll('.ychips button'),function(b){b.setAttribute('aria-pressed',b.dataset.f===k);});}
+    [].forEach.call(document.querySelectorAll('.ychips button'),function(b){b.setAttribute('aria-pressed',b.dataset.f===k);});
+    /* next one coming up, and the month we are in */
+    var n=today(),K=key(Math.max(0,Math.min(364,n))),got=n>364;
+    [].forEach.call(L.querySelectorAll('li'),function(x){var past=n>0&&x.dataset.d<K;x.classList.toggle('past',past);x.classList.remove('nx');if(!past&&!got&&!x.hidden&&n>=0){x.classList.add('nx');got=true;}});
+    var m=L.querySelector('.nx');m=m&&m.closest('.ymon');if(m)L.scrollLeft=m.offsetLeft-16;fit();}
+  /* phones: the rail is only as tall as the month on screen */
+  var tmr;function fit(){var R=document.querySelector('.ylist');if(!matchMedia('(max-width:800px)').matches){R.style.height='';return;}
+    var l=R.scrollLeft,w=R.clientWidth,h=0;[].forEach.call(R.querySelectorAll('.ymon:not([hidden])'),function(m){if(m.offsetLeft<l+w-20&&m.offsetLeft+m.offsetWidth>l+40)h=Math.max(h,m.offsetHeight);});if(h)R.style.height=h+8+'px';}
+  document.querySelector('.ylist').addEventListener('scroll',function(){clearTimeout(tmr);tmr=setTimeout(fit,120);},{passive:true});addEventListener('resize',fit);
+  document.querySelector('.ylist').addEventListener('toggle',function(){setTimeout(fit,0);},true);
+  document.querySelector('.ylist').addEventListener('toggle',function(e){if(e.target.open)[].forEach.call(this.querySelectorAll('details[open]'),function(d){if(d!==e.target)d.open=false;});},true);
   document.querySelector('.ychips').addEventListener('click',function(e){var b=e.target.closest('[data-f]');if(b)f(b.dataset.f);});f('big');
 }
 function homeDraw(){var i=today();if(i<0||i>364)return;var x=day(i,'delhi'),t=x.t[0],E=evs(i),n=null,j;
