@@ -756,3 +756,23 @@ mask-image:linear-gradient(90deg,transparent,#000 var(--f),#000 calc(100% - var(
 .pd-p img{border-radius:9px}
 .lamp img{-webkit-mask-image:linear-gradient(180deg,#000 84%,transparent);mask-image:linear-gradient(180deg,#000 84%,transparent)}
 @media print{.pj-card>img,.pcard>img,.gcard>img{-webkit-mask-image:none;mask-image:none}}
+/* Acharya ji's pujas: photo tiles, one tap each */
+.pj-cards.ptiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:236px;gap:12px;border:0;margin-top:22px}
+.ptiles .pj-card{--f:7px;position:relative;display:flex;align-items:flex-end;overflow:hidden;border:0;padding:0;border-radius:20px;isolation:isolate;background:#571310;color:#fff;
+-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--f),#000 calc(100% - var(--f)),transparent),linear-gradient(180deg,transparent,#000 var(--f),#000 calc(100% - var(--f)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--f),#000 calc(100% - var(--f)),transparent),linear-gradient(180deg,transparent,#000 var(--f),#000 calc(100% - var(--f)),transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+.ptiles .pj-card:first-child{grid-column:span 2;grid-row:span 2}
+.ptiles .pj-card>img{position:absolute;left:0;top:0;width:100%;height:72%;aspect-ratio:auto;object-position:50% 16%;border-radius:0;z-index:-1;-webkit-mask-image:linear-gradient(180deg,#000 48%,transparent);mask-image:linear-gradient(180deg,#000 48%,transparent);transition:transform .5s}
+.ptiles .pj-card:first-child>img{height:86%}
+.ptiles .pj-card div{padding:0 16px 15px;width:100%}
+.ptiles .pj-card h3,.ptiles .pj-card:hover h3{color:#fff;font-size:21px;line-height:1.25}
+.ptiles .pj-card p{color:#FBE9CB;font-size:14px;line-height:1.45;margin-top:3px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.ptiles .pj-card .kab{color:#FFD58A;font-size:13.5px;margin-top:3px;-webkit-line-clamp:1}.ptiles .pj-card .kab b{color:inherit}
+.ptiles .more{display:none!important}
+.ptiles .pj-card:first-child h3{font-size:30px}.ptiles .pj-card:first-child p{font-size:16px;-webkit-line-clamp:3}
+.ptiles .pj-card:focus-visible{outline:3px solid #F9CF70;outline-offset:-10px}
+@media(hover:hover){.ptiles .pj-card:hover>img{transform:scale(1.04)}}
+@media(max-width:1020px){.pj-cards.ptiles{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:200px;gap:8px;margin-top:12px}
+.ptiles .pj-card:first-child{grid-row:auto;--i:1}
+.ptiles .pj-card:first-child>img{left:auto;right:0;width:52%;height:100%;object-position:50% 20%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 50%);mask-image:linear-gradient(90deg,transparent,#000 50%)}
+.ptiles .pj-card:first-child{align-items:center}.ptiles .pj-card:first-child div{width:62%;padding:0 0 0 18px}
+.ptiles .pj-card div{padding:0 13px 13px}.ptiles .pj-card h3,.ptiles .pj-card:hover h3{font-size:18px}.ptiles .pj-card p{font-size:13px}.ptiles .pj-card:first-child h3{font-size:22px}.ptiles .pj-card:first-child p{font-size:14px;-webkit-line-clamp:4}.ptiles .pj-card .kab{display:none}.ptiles .pj-card:first-child .kab{display:-webkit-box;font-size:13px;-webkit-line-clamp:2}}
