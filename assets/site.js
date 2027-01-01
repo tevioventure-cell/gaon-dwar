@@ -4,7 +4,8 @@
 
   /* language: Hindi by default, hand-written English kept in data-en; mantras and shlokas are never translated */
   var GD=window.GD=window.GD||{};
-  GD.lang='hi';
+  var ALT=document.documentElement.getAttribute('data-alt');
+  GD.lang=ALT&&document.documentElement.lang==='en'?'en':'hi';
   GD.t=function(hi,en){return GD.lang==='en'?en:hi;};
   var html=document.documentElement;
   if(!html.getAttribute('data-title-hi'))html.setAttribute('data-title-hi',document.title);
@@ -24,10 +25,10 @@
     document.dispatchEvent(ev);
   }
   [].forEach.call(document.querySelectorAll('[data-lang-toggle]'),function(b){
-    b.addEventListener('click',function(){applyLang(GD.lang==='en'?'hi':'en',true);});
+    b.addEventListener('click',function(){if(ALT){location.href=ALT+location.hash;return;}applyLang(GD.lang==='en'?'hi':'en',true);});
   });
   var saved=null;try{saved=localStorage.getItem('gd-lang');}catch(e){}
-  if(saved==='en')applyLang('en',false);
+  if(saved==='en'&&!ALT)applyLang('en',false);
 
   /* today's tile in the weekday strip */
   var td=document.querySelector('.vaar[data-day="'+new Date().getDay()+'"]');

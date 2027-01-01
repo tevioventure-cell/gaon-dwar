@@ -79,3 +79,13 @@ Applies to every page of gaondwar.in, and to every new page.
 - Holidays are grouped by month in small type (6 months across on desktop, 2 on phone).
 - Holidays: only from a notified government list. Do not print the order number or source line on the page (order numbers are kept in `chhutti.py`).
 - No "coming soon" labels. Products are listed normally, with the WhatsApp question as the button.
+
+## SEO and languages (2 January 2027)
+- Every Hindi page has a real English page at `/en/<same path>/`. Both carry canonical, hreflang (hi, en, x-default = Hindi). The language button goes to the other page.
+- Title up to about 65 characters with the words people type (Hindi, then English in brackets). Description up to 160.
+- Every page has its own share picture in `assets/og/` (1200x630, white left side, photo on the right, logo, kalawa line).
+- Every picture has width, height and alt. Photos stay under about 150 KB.
+- Samagri lists are compact tick boxes with two buttons: send to family (WhatsApp) and print (one page, only the list). Kathas have the same two buttons.
+- Kathas are retold in our own words. No copied text. Traditional texts only when they are old enough to be in the public domain.
+- Dates and times come from our panchang. Fasting pages say who should ask a doctor first.
+- Acharya ji's introduction speaks of 20 years of experience across puja, path, jaap, yagya and muhurat, not of one puja.
