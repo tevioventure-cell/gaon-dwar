@@ -34,12 +34,13 @@ Applies to every page of gaondwar.in, and to every new page.
 5. Samagri with product links  6. What to ask, with the WhatsApp button  7. Related pujas as photo cards  8. Compact footer
 
 ## Lists and steps
-- Show a process as drawn icons on the kalawa thread, grouped in a few parts, one short line each (see "हर पूजा का सामान्य क्रम").
+- Show a process as round real photos (not drawn icons) on the kalawa thread, grouped in a few parts, one short line each (see "हर पूजा का सामान्य क्रम").
 - Keep long lists compact: small cards, one line per item, details open on tap (see the festival calendar).
 
 ## Layout
 - Phone: 16px sides, small type, bottom tab bar, works down to 320px wide.
 - Panchang: day details and the month fit on one laptop screen, down to the share and print buttons.
+- Aarti page: same layout as the panchang. Slim header, deity tabs with photos, one aarti at a time on one screen.
 - Photo credit: one tiny line in the footer (the Wellcome Collection licence requires it).
 
 ## Facts
