@@ -925,5 +925,5 @@ body:has(.calm.tool) header.site::after{background-size:585px 13px!important;hei
 .fromgd::after{background:url(kamal-patti.svg) 0 50%/110px 34px repeat-x!important;height:34px!important;border-radius:0!important;-webkit-mask-image:linear-gradient(90deg,#000 55%,transparent)!important;mask-image:linear-gradient(90deg,#000 55%,transparent)!important}
 .mans>.man+.man{position:relative}.mans>.man+.man::before{content:"";position:absolute;left:50%;top:-22px;width:86px;height:42px;transform:translateX(-50%);background:url(kamal.svg) 50%/58px 38px no-repeat,radial-gradient(closest-side,#751911 72%,transparent)}
 @media(max-width:800px){.fromgd::after{background-size:84px 26px!important;height:26px!important}}
-.fromgd::after{max-width:275px;-webkit-mask-image:none!important;mask-image:none!important;background-repeat:space no-repeat!important}
+.fromgd::after{max-width:220px;-webkit-mask-image:none!important;mask-image:none!important;background-repeat:repeat-x!important}
 .mans>.man:not(:last-child){padding-bottom:34px!important}.mans>.man+.man{padding-top:36px!important}
