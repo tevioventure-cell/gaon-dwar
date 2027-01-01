@@ -1,0 +1,43 @@
+# GaonDwar website: design rules
+
+Applies to every page of gaondwar.in, and to every new page.
+
+## Feel
+- Spiritual and calm. Every page should look like one family (reference pages: /about/ and /acharya/).
+- The first screen shows heading, one or two lines of text and the main action together with the photo. Never a photo alone.
+
+## Photos
+- The photo melts into the background colour behind the text (CSS mask fade). No photo sitting in a hard box at the top of a page.
+- Every photo must match its subject: panchang shows a calendar, puja pages show the deity or ritual.
+- Temple, Ganga, diya, lotus, village, puja items. Warm or saffron-lit photos.
+- Stock village photos carry the small line "गाँव की प्रतीकात्मक तस्वीरें". Real photos of Chandanpur replace them when available.
+- Products are shown whole, not cropped.
+
+## Colours
+- Sindoor maroon #7A1E1A (headings, main buttons), deep maroon #571310 (footer)
+- Kesariya #C4510C (step numbers), saffron morning #FFE7B8 to #FFD08A (first section)
+- Haldi #F9CF70 and #EACF98, chandan #FCF3E1 (quiet sections), white
+- No black or grey blocks. Dark maroon only for mantras, the evening aarti header, one story band and the footer.
+- Kalawa line (sindoor and haldi, 5px) under the header and above the footer.
+
+## Type and text
+- Headings: Tiro Devanagari Hindi. Body: Mukta.
+- No small label above a heading. No arrows in links.
+- Hindi first, English through the language button. Mantras and aartis are never translated in place.
+
+## Buttons
+- One clean style: 8px corners, solid maroon; white with a grey outline for the second action. No bell-shaped buttons.
+- WhatsApp logo instead of the word where possible.
+
+## Page order
+1. Melting first section  2. White section  3. Chandan section with steps  4. Sindoor band for the mantra
+5. Samagri with product links  6. What to ask, with the WhatsApp button  7. Related pujas as photo cards  8. Compact footer
+
+## Layout
+- Phone: 16px sides, small type, bottom tab bar, works down to 320px wide.
+- Panchang: day details and the month fit on one laptop screen, down to the share and print buttons.
+- Photo credit: one tiny line in the footer (the Wellcome Collection licence requires it).
+
+## Facts
+- No claim without a source. Anything Acharya ji has not checked is described as the usual practice.
+- Mrityunjay jaap: always say it is a prayer, not a replacement for treatment.
