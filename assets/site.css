@@ -351,3 +351,4 @@ section{padding:72px 0}.wrap,.wrap.pagehead{padding-left:20px;padding-right:20px
 .si .pl::before{border-color:var(--geru)!important}
 @media(min-width:1000px){.prods{grid-template-columns:repeat(4,minmax(0,1fr));gap:72px 24px}}
 @media(min-width:801px){.lamp picture img{object-position:60% 40%}}
+.pothi{background:var(--geru)!important}
