@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/satyanarayan", "destination": "/puja/satyanarayan-vidhi/", "permanent": false },
+    { "source": "/satyanarayan/", "destination": "/puja/satyanarayan-vidhi/", "permanent": false }
+  ]
+}
