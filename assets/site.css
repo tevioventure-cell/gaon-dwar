@@ -828,7 +828,7 @@ mask-image:linear-gradient(90deg,transparent,#000 var(--f),#000 calc(100% - var(
 /* desktop menu: a small lit arch over every name */
 @media(min-width:1021px){header.site .nav{min-height:92px}header.site .menu{gap:20px;align-items:flex-end}
 header.site .menu>a{position:relative;display:inline-block;margin-top:30px;padding:9px 15px;border:0!important;background:none;font:400 18px/1.35 'Tiro',serif;color:#3b211b;white-space:nowrap}
-header.site .menu>a::before{content:"";position:absolute;inset:0;border:9px solid transparent;border-image:url(bel-neel.svg) 12 round;opacity:0;transform:scale(.94,.82);transition:opacity .2s,transform .25s;pointer-events:none}
+header.site .menu>a::before{content:"";position:absolute;inset:0;border:9px solid transparent;border-image:url(bel-neel.svg) 18 stretch;opacity:0;transform:scale(.94,.82);transition:opacity .2s,transform .25s;pointer-events:none}
 header.site .menu>a::after{content:"";position:absolute;left:50%;right:auto;top:auto;bottom:calc(100% - 4px);width:69px;height:37px;margin:0;opacity:0;background:var(--mn) 50% 100%/contain no-repeat;transform:translateX(-50%) scaleY(.2);transform-origin:50% 100%;transition:opacity .2s,transform .28s;pointer-events:none}
 header.site .menu>a[aria-current]{color:#7A1E1A}header.site .menu>a:hover,header.site .menu>a:focus-visible{color:#173A7A;outline:0}
 header.site .menu>a:is(:hover,:focus-visible,[aria-current])::before{opacity:1;transform:none}header.site .menu>a:is(:hover,:focus-visible,[aria-current])::after{opacity:1;transform:translateX(-50%)}
@@ -895,29 +895,35 @@ main .pmonths button:not(.on):not([aria-pressed="true"]):hover{background:#FFE9C
 /* product photos carry a painted bel frame (baked in, bel.py) */
 .prod>img,.item>img,.gcard>img,.kit>img{-webkit-mask-image:none!important;mask-image:none!important;border-radius:0!important;box-shadow:none!important;aspect-ratio:1/1;object-fit:contain!important;filter:drop-shadow(0 6px 9px rgba(90,45,10,.16))}
 /* painted toran: under the header, over the footer */
-header.site::after,footer.site::after{background:url(toran-patti.svg) 50% 0/104px 30px repeat-x!important;height:30px!important;pointer-events:none}
+header.site::after,footer.site::after{background:url(rekha-patti.svg) 50% 0/720px 16px repeat-x!important;height:16px!important;pointer-events:none}
 header.site::after{top:100%!important;bottom:auto!important}footer.site::after{top:0!important;bottom:auto!important}
 footer.site{padding-top:calc(var(--fp,26px) + 26px)!important}
-@media(max-width:800px){header.site::after,footer.site::after{background-size:83.2px 24px!important;height:24px!important}}
+@media(max-width:800px){header.site::after,footer.site::after{background-size:585px 13px!important;height:13px!important}}
 /* six festival pujas in one row */
 @media(min-width:801px){.grp .pcards:has(>:nth-child(6)){grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}.grp .pcards:has(>:nth-child(6)) h3{font-size:19px}.grp .pcards:has(>:nth-child(6)) p{font-size:14px}}
 /* art lines in place of plain dividers; drawn over the old 1px border so nothing shifts */
-.lists>div>ul,.lists.one>div>ul,dl.rows.two2,.ways>.card,.phero .when,.pj-cards:not(.ptiles){border-image:url(lata.svg) 100% 0 0 0/13px 0 0 0/6px 0 0 0 round!important}
-.care li,.lists li,dl.rows.two2>div,.pj-cards:not(.ptiles)>.pj-card,.ymon li,.pmlist button{border-image:url(lata-s.svg) 0 0 100% 0/0 0 9px 0/0 0 4px 0 round!important}
-.pday>dl>div,.pday details>summary,.pday .chog,.pday details dl>div,.pmlist{border-image:url(lata-s.svg) 100% 0 0 0/8px 0 0 0/4px 0 0 0 round!important}
-.mans>.man,.days .dgrid,ol.nine,footer.site .legal{border-image:url(lata-l.svg) 100% 0 0 0/13px 0 0 0/6px 0 0 0 round!important}
+.lists>div>ul,.lists.one>div>ul,dl.rows.two2,.ways>.card,.phero .when,.pj-cards:not(.ptiles){border-image:url(rekha.svg) 100% 0 0 0/10px 0 0 0/6px 0 0 0 repeat!important}
+.care li,.lists li,dl.rows.two2>div,.pj-cards:not(.ptiles)>.pj-card,.ymon li,.pmlist button{border-image:url(rekha-s.svg) 0 0 100% 0/0 0 7px 0/0 0 4px 0 repeat!important}
+.pday>dl>div,.pday details>summary,.pday .chog,.pday details dl>div,.pmlist{border-image:url(rekha-s.svg) 100% 0 0 0/7px 0 0 0/4px 0 0 0 repeat!important}
+.mans>.man,.days .dgrid,ol.nine,footer.site .legal{border-image:url(rekha-l.svg) 100% 0 0 0/10px 0 0 0/6px 0 0 0 repeat!important}
 .mans>.man:first-child{border-image:none!important;border-top-color:transparent!important}
-ol.nine>li{border-image:url(lata-ls.svg) 0 0 100% 0/0 0 9px 0/0 0 4px 0 round!important}
-.days .ptoday{border-image:url(lata-l.svg) 0 0 100% 0/0 0 13px 0/0 0 6px 0 round!important}
+ol.nine>li{border-image:url(rekha-ls.svg) 0 0 100% 0/0 0 7px 0/0 0 4px 0 repeat!important}
+.days .ptoday{border-image:url(rekha-l.svg) 0 0 100% 0/0 0 10px 0/0 0 6px 0 repeat!important}
 .days .dgrid+*{margin-top:0}.lists>div>h3{margin-bottom:16px}
 
-@media(max-width:800px){.prods{border-image:url(lata.svg) 100% 0 0 0/13px 0 0 0/6px 0 0 0 round!important}.prods>.prod{border-image:url(lata-s.svg) 0 0 100% 0/0 0 9px 0/0 0 4px 0 round!important}
+@media(max-width:800px){.prods{border-image:url(rekha.svg) 100% 0 0 0/10px 0 0 0/6px 0 0 0 repeat!important}.prods>.prod{border-image:url(rekha-s.svg) 0 0 100% 0/0 0 7px 0/0 0 4px 0 repeat!important}
 .pj .crumb{margin-top:20px}}
-.mm-ln{border-image:url(lata-s.svg) 100% 0 0 0/9px 0 0 0/4px 0 0 0 round!important}
+.mm-ln{border-image:url(rekha-s.svg) 100% 0 0 0/7px 0 0 0/4px 0 0 0 repeat!important}
 .lists ul>li:first-child{padding-top:19px!important}.phero .when{padding-top:20px!important}dl.rows.two2>div:nth-child(-n+2){padding-top:22px!important}.mans>.man+.man{padding-top:30px!important}
 @media(min-width:801px){.days .vaar.today{border-top-color:transparent!important}.days .vaar.today b,.days .vaar.today span{color:#FFD58A!important}.melt.person .wrap{padding-top:62px!important}.pj .crumb{padding-top:10px}}
 .melt.dark>img[src*="gaon-chitra"]{object-position:72% 50%}
-body:has(.calm.tool) header.site::after{background-size:69.3px 20px!important;height:20px!important}
+body:has(.calm.tool) header.site::after{background-size:585px 13px!important;height:13px!important}
 @media(min-width:801px){.pj .band .crumb{margin-top:20px!important}.calm.tool .wrap{padding-top:22px!important;padding-bottom:5px!important}}
 @media(min-width:1021px){body:has(.calm.tool) header.site .nav{min-height:68px!important}body:has(.calm.tool) header.site .menu>a{margin-top:22px!important}}
-@media(min-width:1021px){main .calm.tool{padding-top:25px!important;padding-bottom:5px!important}main .calm.tool h1{font-size:29px!important;line-height:1.3!important}}
+@media(min-width:1021px){main .calm.tool{padding-top:20px!important;padding-bottom:8px!important}main .calm.tool h1{font-size:29px!important;line-height:1.3!important}}
+
+.fromgd::after{background:url(kamal-patti.svg) 0 50%/110px 34px repeat-x!important;height:34px!important;border-radius:0!important;-webkit-mask-image:linear-gradient(90deg,#000 55%,transparent)!important;mask-image:linear-gradient(90deg,#000 55%,transparent)!important}
+.mans>.man+.man{position:relative}.mans>.man+.man::before{content:"";position:absolute;left:50%;top:-22px;width:86px;height:42px;transform:translateX(-50%);background:url(kamal.svg) 50%/58px 38px no-repeat,radial-gradient(closest-side,#751911 72%,transparent)}
+@media(max-width:800px){.fromgd::after{background-size:84px 26px!important;height:26px!important}}
+.fromgd::after{max-width:275px;-webkit-mask-image:none!important;mask-image:none!important;background-repeat:space no-repeat!important}
+.mans>.man:not(:last-child){padding-bottom:34px!important}.mans>.man+.man{padding-top:36px!important}

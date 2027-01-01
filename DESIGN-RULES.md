@@ -57,10 +57,11 @@ Applies to every page of gaondwar.in, and to every new page.
 - Where "GaonDwar" stands in a heading, show the real logo in the painted plaque (`.gdl`).
 - Sections melt into each other: no hard lines. No idle space: section padding 34 to 46px on desktop, photos cropped to what matters.
 - Navagraha: nine-square mandal order, Surya in the centre, east at the top, with mantra and samidha in each square.
-- Desktop menu: plain text. On hover a Maithili frame appears around the word with its own small drawing on top (`chitra.py`: kalash, sun and moon, diya, samagri jar, peacocks at the door) in neel (indigo) and haldi; the open page keeps the same frame in sindoor (`folk.py`). No photos in the menu.
+- Desktop menu: plain text. On hover a frame of hand-drawn lines appears around the word with its own small drawing on top (`chitra.py`: kalash, sun and moon, diya, samagri jar, peacocks at the door) in neel (indigo) and haldi; the open page keeps the same frame in sindoor (`folk.py`). No photos in the menu.
 - Buttons change colour on hover: sindoor turns kesariya, light ones turn sindoor, light ones on dark turn haldi.
 - Mother and daughter are shown as a Maithili drawing (`maabeti.py`), not by photo.
-- Product photos sit in a painted bel frame with puja drawings in the corners (`bel.py`), colour by product. Deity paintings keep soft edges.
-- The painted toran (triangles and hanging petals, `toran-patti.svg`) runs under the header and over the footer.
-- No plain divider lines: use the vines `lata.svg` (main), `lata-s.svg` (lists), `lata-l.svg` and `lata-ls.svg` (dark ground). Only the calendar grid keeps thin lines, for reading.
+- Product photos sit in three hand-drawn lines (thick dark, red, thin dark). No flowers, vines or corner motifs (`rekha.py`).
+- The same three hand-drawn lines run under the header and over the footer. No jhalar.
+- Dividers are hand-drawn lines (`rekha*.svg`), never ruler-straight ones. Only the calendar grid keeps thin lines, for reading.
 - Where no honest photo exists, draw the scene in Maithili style (`vrat.py`, `gaon.py`), not a stock photo.
+- When a flower is needed, use the painted lotus (pink and white, red and yellow: `kamal.svg`, `kamal-patti.svg`), a few at a time. No small six-petal flowers on vines.
