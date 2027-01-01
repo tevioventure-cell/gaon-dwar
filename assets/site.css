@@ -652,3 +652,8 @@ body:has(.pan) header.site .nav{min-height:60px}body:has(.pan) header.site .bran
 /* ---- about: photo ends just below the village ---- */
 @media(min-width:801px){.ahero{padding:56px 0 30px}.ahero>img{height:auto;bottom:-18.2vw;-webkit-mask-image:linear-gradient(180deg,transparent 20%,rgba(0,0,0,.55) 41%,#000 54%);mask-image:linear-gradient(180deg,transparent 20%,rgba(0,0,0,.55) 41%,#000 54%)}.ahero small{bottom:5px}}
 @media(max-width:800px){.ahero{padding-bottom:84px}.ahero>img{bottom:-122px}}
+/* ---- compact language button (tap area stays 44px) ---- */
+header.site .lang{height:26px!important;min-height:0!important;position:relative;overflow:visible;border-radius:13px;font-size:12px;line-height:1}
+header.site .lang span{min-width:27px!important;padding:0 6px!important;font-size:12px!important;border-radius:0}
+header.site .lang .l-hi{border-radius:12px 0 0 12px!important}header.site .lang .l-en{border-radius:0 12px 12px 0!important}
+header.site .lang::after{content:"";position:absolute;inset:-10px -6px}
