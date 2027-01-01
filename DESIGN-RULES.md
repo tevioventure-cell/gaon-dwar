@@ -3,7 +3,7 @@
 Applies to every page of gaondwar.in, and to every new page.
 
 ## Feel
-- Spiritual and calm. Every page should look like one family (reference pages: /about/ and /acharya/).
+- Spiritual and calm. Every page should look like one family (reference pages: /about/ and /acharya-vijaybaruaji/).
 - The first screen shows heading, one or two lines of text and the main action together with the photo. Never a photo alone.
 
 ## Photos

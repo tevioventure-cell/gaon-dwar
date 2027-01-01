@@ -1,6 +1,24 @@
 {
   "redirects": [
-    { "source": "/satyanarayan", "destination": "/puja/satyanarayan-vidhi/", "permanent": false },
-    { "source": "/satyanarayan/", "destination": "/puja/satyanarayan-vidhi/", "permanent": false }
+    {
+      "source": "/satyanarayan",
+      "destination": "/puja/satyanarayan-vidhi/",
+      "permanent": false
+    },
+    {
+      "source": "/satyanarayan/",
+      "destination": "/puja/satyanarayan-vidhi/",
+      "permanent": false
+    },
+    {
+      "source": "/acharya",
+      "destination": "/acharya-vijaybaruaji/",
+      "permanent": false
+    },
+    {
+      "source": "/acharya/",
+      "destination": "/acharya-vijaybaruaji/",
+      "permanent": false
+    }
   ]
 }
