@@ -57,11 +57,14 @@ Applies to every page of gaondwar.in, and to every new page.
 - Where "GaonDwar" stands in a heading, show the real logo in the painted plaque (`.gdl`).
 - Sections melt into each other: no hard lines. No idle space: section padding 34 to 46px on desktop, photos cropped to what matters.
 - Navagraha: nine-square mandal order, Surya in the centre, east at the top, with mantra and samidha in each square.
-- Desktop menu: plain text. On hover a frame of hand-drawn lines appears around the word with its own small drawing on top (`chitra.py`: kalash, sun and moon, diya, samagri jar, peacocks at the door) in neel (indigo) and haldi; the open page keeps the same frame in sindoor (`folk.py`). No photos in the menu.
+- Desktop menu: plain text. On hover a twisted-thread frame appears around the word with its own small drawing on top (`chitra.py`: kalash, sun and moon, diya, samagri jar, peacocks at the door) in neel (indigo) and haldi; the open page keeps the same frame in sindoor (`folk.py`). No photos in the menu.
 - Buttons change colour on hover: sindoor turns kesariya, light ones turn sindoor, light ones on dark turn haldi.
 - Mother and daughter are shown as a Maithili drawing (`maabeti.py`), not by photo.
-- Product photos sit in three hand-drawn lines (thick dark, red, thin dark). No flowers, vines or corner motifs (`rekha.py`).
-- The same three hand-drawn lines run under the header and over the footer. No jhalar.
-- Dividers are hand-drawn lines (`rekha*.svg`), never ruler-straight ones. Only the calendar grid keeps thin lines, for reading.
+- Product photos sit in a kalawa (mauli) thread with one thin red line inside (`rekha.py`). No flowers, vines or corner motifs.
+- One kalawa thread runs under the header and over the footer. No jhalar.
+- Dividers are thin kalawa threads (`rekha*.svg`), never ruler-straight lines. Only the calendar grid keeps thin lines, for reading.
 - Where no honest photo exists, draw the scene in Maithili style (`vrat.py`, `gaon.py`), not a stock photo.
 - When a flower is needed, use the painted lotus (pink and white, red and yellow: `kamal.svg`, `kamal-patti.svg`), a few at a time. No small six-petal flowers on vines.
+- Puja and deity pictures on cards carry a kalawa thread and a thin red line (`rekha-do.svg`), not faded edges. Hero photos still melt into the page.
+- Do not write free, price or offer words on a product while no product shows a price.
+- Muhurat section on the Acharya page (`muhurat.py`): one drawing and one WhatsApp link per occasion. Promise no fee, time or date there.

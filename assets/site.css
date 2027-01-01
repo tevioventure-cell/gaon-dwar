@@ -828,7 +828,7 @@ mask-image:linear-gradient(90deg,transparent,#000 var(--f),#000 calc(100% - var(
 /* desktop menu: a small lit arch over every name */
 @media(min-width:1021px){header.site .nav{min-height:92px}header.site .menu{gap:20px;align-items:flex-end}
 header.site .menu>a{position:relative;display:inline-block;margin-top:30px;padding:9px 15px;border:0!important;background:none;font:400 18px/1.35 'Tiro',serif;color:#3b211b;white-space:nowrap}
-header.site .menu>a::before{content:"";position:absolute;inset:0;border:9px solid transparent;border-image:url(bel-neel.svg) 18 stretch;opacity:0;transform:scale(.94,.82);transition:opacity .2s,transform .25s;pointer-events:none}
+header.site .menu>a::before{content:"";position:absolute;inset:0;border:9px solid transparent;border-image:url(bel-neel.svg) 20 round;opacity:0;transform:scale(.94,.82);transition:opacity .2s,transform .25s;pointer-events:none}
 header.site .menu>a::after{content:"";position:absolute;left:50%;right:auto;top:auto;bottom:calc(100% - 4px);width:69px;height:37px;margin:0;opacity:0;background:var(--mn) 50% 100%/contain no-repeat;transform:translateX(-50%) scaleY(.2);transform-origin:50% 100%;transition:opacity .2s,transform .28s;pointer-events:none}
 header.site .menu>a[aria-current]{color:#7A1E1A}header.site .menu>a:hover,header.site .menu>a:focus-visible{color:#173A7A;outline:0}
 header.site .menu>a:is(:hover,:focus-visible,[aria-current])::before{opacity:1;transform:none}header.site .menu>a:is(:hover,:focus-visible,[aria-current])::after{opacity:1;transform:translateX(-50%)}
@@ -895,29 +895,29 @@ main .pmonths button:not(.on):not([aria-pressed="true"]):hover{background:#FFE9C
 /* product photos carry a painted bel frame (baked in, bel.py) */
 .prod>img,.item>img,.gcard>img,.kit>img{-webkit-mask-image:none!important;mask-image:none!important;border-radius:0!important;box-shadow:none!important;aspect-ratio:1/1;object-fit:contain!important;filter:drop-shadow(0 6px 9px rgba(90,45,10,.16))}
 /* painted toran: under the header, over the footer */
-header.site::after,footer.site::after{background:url(rekha-patti.svg) 50% 0/720px 16px repeat-x!important;height:16px!important;pointer-events:none}
+header.site::after,footer.site::after{background:url(rekha-patti.svg) 50% 0/450px 10px repeat-x!important;height:10px!important;pointer-events:none}
 header.site::after{top:100%!important;bottom:auto!important}footer.site::after{top:0!important;bottom:auto!important}
 footer.site{padding-top:calc(var(--fp,26px) + 26px)!important}
-@media(max-width:800px){header.site::after,footer.site::after{background-size:585px 13px!important;height:13px!important}}
+@media(max-width:800px){header.site::after,footer.site::after{background-size:360px 8px!important;height:8px!important}}
 /* six festival pujas in one row */
 @media(min-width:801px){.grp .pcards:has(>:nth-child(6)){grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}.grp .pcards:has(>:nth-child(6)) h3{font-size:19px}.grp .pcards:has(>:nth-child(6)) p{font-size:14px}}
 /* art lines in place of plain dividers; drawn over the old 1px border so nothing shifts */
-.lists>div>ul,.lists.one>div>ul,dl.rows.two2,.ways>.card,.phero .when,.pj-cards:not(.ptiles){border-image:url(rekha.svg) 100% 0 0 0/10px 0 0 0/6px 0 0 0 repeat!important}
-.care li,.lists li,dl.rows.two2>div,.pj-cards:not(.ptiles)>.pj-card,.ymon li,.pmlist button{border-image:url(rekha-s.svg) 0 0 100% 0/0 0 7px 0/0 0 4px 0 repeat!important}
-.pday>dl>div,.pday details>summary,.pday .chog,.pday details dl>div,.pmlist{border-image:url(rekha-s.svg) 100% 0 0 0/7px 0 0 0/4px 0 0 0 repeat!important}
-.mans>.man,.days .dgrid,ol.nine,footer.site .legal{border-image:url(rekha-l.svg) 100% 0 0 0/10px 0 0 0/6px 0 0 0 repeat!important}
+.lists>div>ul,.lists.one>div>ul,dl.rows.two2,.ways>.card,.phero .when,.pj-cards:not(.ptiles){border-image:url(rekha.svg) 100% 0 0 0/8px 0 0 0/4px 0 0 0 repeat!important}
+.care li,.lists li,dl.rows.two2>div,.pj-cards:not(.ptiles)>.pj-card,.ymon li,.pmlist button{border-image:url(rekha-s.svg) 0 0 100% 0/0 0 5px 0/0 0 2px 0 repeat!important}
+.pday>dl>div,.pday details>summary,.pday .chog,.pday details dl>div,.pmlist{border-image:url(rekha-s.svg) 100% 0 0 0/5px 0 0 0/2px 0 0 0 repeat!important}
+.mans>.man,.days .dgrid,ol.nine,footer.site .legal{border-image:url(rekha-l.svg) 100% 0 0 0/8px 0 0 0/4px 0 0 0 repeat!important}
 .mans>.man:first-child{border-image:none!important;border-top-color:transparent!important}
-ol.nine>li{border-image:url(rekha-ls.svg) 0 0 100% 0/0 0 7px 0/0 0 4px 0 repeat!important}
-.days .ptoday{border-image:url(rekha-l.svg) 0 0 100% 0/0 0 10px 0/0 0 6px 0 repeat!important}
+ol.nine>li{border-image:url(rekha-ls.svg) 0 0 100% 0/0 0 5px 0/0 0 2px 0 repeat!important}
+.days .ptoday{border-image:url(rekha-l.svg) 0 0 100% 0/0 0 8px 0/0 0 4px 0 repeat!important}
 .days .dgrid+*{margin-top:0}.lists>div>h3{margin-bottom:16px}
 
-@media(max-width:800px){.prods{border-image:url(rekha.svg) 100% 0 0 0/10px 0 0 0/6px 0 0 0 repeat!important}.prods>.prod{border-image:url(rekha-s.svg) 0 0 100% 0/0 0 7px 0/0 0 4px 0 repeat!important}
+@media(max-width:800px){.prods{border-image:url(rekha.svg) 100% 0 0 0/8px 0 0 0/4px 0 0 0 repeat!important}.prods>.prod{border-image:url(rekha-s.svg) 0 0 100% 0/0 0 5px 0/0 0 2px 0 repeat!important}
 .pj .crumb{margin-top:20px}}
-.mm-ln{border-image:url(rekha-s.svg) 100% 0 0 0/7px 0 0 0/4px 0 0 0 repeat!important}
+.mm-ln{border-image:url(rekha-s.svg) 100% 0 0 0/5px 0 0 0/2px 0 0 0 repeat!important}
 .lists ul>li:first-child{padding-top:19px!important}.phero .when{padding-top:20px!important}dl.rows.two2>div:nth-child(-n+2){padding-top:22px!important}.mans>.man+.man{padding-top:30px!important}
 @media(min-width:801px){.days .vaar.today{border-top-color:transparent!important}.days .vaar.today b,.days .vaar.today span{color:#FFD58A!important}.melt.person .wrap{padding-top:62px!important}.pj .crumb{padding-top:10px}}
 .melt.dark>img[src*="gaon-chitra"]{object-position:72% 50%}
-body:has(.calm.tool) header.site::after{background-size:585px 13px!important;height:13px!important}
+body:has(.calm.tool) header.site::after{background-size:360px 8px!important;height:8px!important}
 @media(min-width:801px){.pj .band .crumb{margin-top:20px!important}.calm.tool .wrap{padding-top:22px!important;padding-bottom:5px!important}}
 @media(min-width:1021px){body:has(.calm.tool) header.site .nav{min-height:68px!important}body:has(.calm.tool) header.site .menu>a{margin-top:22px!important}}
 @media(min-width:1021px){main .calm.tool{padding-top:20px!important;padding-bottom:8px!important}main .calm.tool h1{font-size:29px!important;line-height:1.3!important}}
@@ -927,3 +927,32 @@ body:has(.calm.tool) header.site::after{background-size:585px 13px!important;hei
 @media(max-width:800px){.fromgd::after{background-size:84px 26px!important;height:26px!important}}
 .fromgd::after{max-width:220px;-webkit-mask-image:none!important;mask-image:none!important;background-repeat:repeat-x!important}
 .mans>.man:not(:last-child){padding-bottom:34px!important}.mans>.man+.man{padding-top:36px!important}
+
+/* puja pictures: two hand-drawn lines */
+.pcard>img,.art>img,.pil img{-webkit-mask-image:none!important;mask-image:none!important;box-sizing:border-box;border:10px solid transparent!important;border-radius:18px!important;border-image:url(rekha-do.svg) 28 round!important;background:none!important}
+.ptiles .pj-card::after{content:""!important;position:absolute;inset:0;z-index:3;border:10px solid transparent;border-image:url(rekha-do.svg) 28 round;pointer-events:none;background:none}
+.ptiles .pj-card{-webkit-mask-image:none!important;mask-image:none!important;overflow:hidden;clip-path:inset(2px round 16px);border-radius:16px!important}.ptiles .pj-card>div{padding-left:20px!important;padding-right:16px!important;padding-bottom:18px!important}
+@media(max-width:800px){.pcard>img,.art>img,.pil img,.ptiles .pj-card::after{border-width:8px!important}}
+
+/* muhurat: eight occasions */
+.mulead{max-width:44em;margin:10px 0 0}.mug{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.mu{display:flex;flex-direction:column;background:#fff;border:10px solid transparent;border-image:url(rekha-do.svg) 28 round;background-clip:padding-box;padding:12px 14px 14px}
+.mu img{width:86px;height:73px;margin:0 0 10px}.mu>div{display:flex;flex-direction:column;flex:1}.mu h3{font-size:21px!important;line-height:1.35;margin:0}.mu p{font-size:15px;line-height:1.55;color:#54443a;margin:4px 0 12px}
+.wm{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:7px;min-height:44px;font-weight:600;font-size:15px;line-height:1.3;color:#7A1E1A;text-decoration:none;transition:color .18s}.wm::before{content:"";flex:none;width:19px;height:19px;background:currentColor;-webkit-mask:url(whatsapp.svg) 50%/contain no-repeat;mask:url(whatsapp.svg) 50%/contain no-repeat}
+@media(hover:hover){.wm:hover{color:#C4510C;text-decoration:underline;text-underline-offset:4px}}
+.muq{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin-top:26px;align-items:start}.muq details{border-bottom:1px solid transparent;border-image:url(rekha-s.svg) 0 0 100% 0/0 0 5px 0/0 0 2px 0 repeat}.muq summary{cursor:pointer;padding:13px 0;font-weight:600;font-size:16.5px;min-height:44px;box-sizing:border-box}.muq details p{margin:0 0 14px;font-size:15.5px;line-height:1.65}.muq a{color:#7A1E1A}
+@media(max-width:1020px){.mug{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.mug{gap:10px;margin-top:16px}.mu{border-width:8px;padding:8px 8px 6px}.mu img{width:64px;height:54px;margin-bottom:6px}.mu h3{font-size:17px!important}.mu p{font-size:14px;line-height:1.45;margin-bottom:6px}.wm{font-size:14px;gap:6px}.muq{grid-template-columns:1fr;margin-top:16px}}
+
+/* the thread under the steps and round the nine grahas is the same mauli */
+@media(min-width:801px){.kdhaga li::before{background:url(rekha.svg) 0 50%/300px 8px repeat-x!important;height:8px!important;top:49px!important}}
+@media(max-width:800px){.kdhaga li::before{background:url(rekha-v.svg) 50% 0/8px 300px repeat-y!important;width:8px!important;left:35px!important}}
+.nav9{border-width:12px!important;border-image:url(rekha-do.svg) 28 round!important}@media(max-width:800px){.nav9{border-width:9px!important}}
+/* small buttons: warm ground, gold edge, sindoor words; day buttons are shaped like a garland: petal ends, sun in the middle */
+main .btn.ghost,main .pd-do button,main .ado button,main .asize button,main .pcal .pnav button,main .ychips button:not(.on):not([aria-pressed="true"]):not([aria-selected="true"]){border:1.5px solid #DDAE55!important;color:#7A1E1A;background:#FFF9EA}
+main .pd-do{gap:6px!important}main .pd-do button{background:linear-gradient(180deg,#FFF6DD,#FFE6AE)!important;font-weight:600;min-height:44px;display:flex;align-items:center;justify-content:center;gap:7px;box-shadow:inset 0 0 0 2.5px #FFF9EA}
+main .pd-do button:first-child,main .ado button:first-of-type{border-radius:24px 9px 9px 24px!important}main .pd-do button:last-child,main .ado button:last-of-type{border-radius:9px 24px 24px 9px!important}
+main .pd-do button:nth-child(2){border-radius:9px!important}main .pd-do button:nth-child(2)::before{content:"";width:22px;height:22px;flex:none;background:url(suraj.svg) 50%/contain no-repeat}
+main .ado button{background:linear-gradient(180deg,#FFF6DD,#FFE6AE)!important;font-weight:600;min-height:44px;box-shadow:inset 0 0 0 2.5px #FFF9EA}
+main .pd-p a{background:#fff!important;border:1.5px solid #DDAE55!important;border-radius:30px!important;color:#7A1E1A!important;transition:background-color .18s,border-color .18s,color .18s}main .pd-p a img{border-radius:50%!important;object-position:50% 8%;box-shadow:0 0 0 2px #fff,0 0 0 3.5px #DDAE55}
+@media(hover:hover){main .pd-do button:hover,main .ado button:hover{background:#7A1E1A!important;border-color:#7A1E1A!important;color:#fff!important;box-shadow:inset 0 0 0 2.5px #A64034}main .pd-p a:hover{background:#FFE9BC!important;border-color:#C4510C!important}}
