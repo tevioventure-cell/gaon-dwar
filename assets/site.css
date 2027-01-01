@@ -367,3 +367,4 @@ section{padding:72px 0}.wrap,.wrap.pagehead{padding-left:20px;padding-right:20px
 html:not([lang="en"]) .lang .l-hi,html[lang="en"] .lang .l-en{background:var(--geru)!important;color:#fff!important}
 .lang:hover{border-color:var(--geru-deep)}
 @media(max-width:420px){.lang{height:36px}.lang span{min-width:34px;padding:0 7px!important;font-size:14px}}
+@media(max-width:379px){header.site .brand{left:52px;transform:none}header.site .brand img{height:38px}}
