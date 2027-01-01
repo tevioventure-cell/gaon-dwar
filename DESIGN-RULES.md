@@ -70,3 +70,6 @@ Applies to every page of gaondwar.in, and to every new page.
 - Muhurat section on the Acharya page (`muhurat.py`): one drawing and one WhatsApp link per occasion. Promise no fee, time or date there.
 - A thread is never geometric: it bends, changes thickness, shows strands and stray fibres, and hangs a little between two beads. Neighbouring threads must not repeat the same bend.
 - Month headings are hand-cut blocks with the thread along the foot (`maah-1..3.svg`).
+- The thread stays thin and light: about 5px under the header, 3 to 4px elsewhere, under 2px in lists, in soft red, orange and haldi.
+- SEO and AI answers (`seo.py`, run last): every page needs its own title with the Roman spelling people type, a description, a canonical, and structured data built only from text the page shows. New pages go into sitemap.xml and llms.txt by themselves.
+- Product buttons in a row sit on one line.

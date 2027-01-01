@@ -3,22 +3,22 @@
     {
       "source": "/satyanarayan",
       "destination": "/puja/satyanarayan-vidhi/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/satyanarayan/",
       "destination": "/puja/satyanarayan-vidhi/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/acharya",
       "destination": "/acharya-vijaybaruaji/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/acharya/",
       "destination": "/acharya-vijaybaruaji/",
-      "permanent": false
+      "permanent": true
     }
   ]
 }
