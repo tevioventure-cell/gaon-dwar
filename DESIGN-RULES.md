@@ -76,5 +76,6 @@ Applies to every page of gaondwar.in, and to every new page.
 - Every round photo (steps, grahas) has a kalawa tied round it with a small knot and two loose ends (`gola-1..4.svg`); the thread between beads hangs, never straight.
 - New pages (rahu-kaal, gyan, holidays) follow the same rules: melting first section, photo beads for steps, kalawa frames on cards, thread lines in lists and tables. Long daily tables use soft row tint, no ruled lines.
 - Articles in /gyan/ are in our own words, signed GaonDwar, and never say Acharya ji has checked them unless he has.
+- Holidays are grouped by month in small type (6 months across on desktop, 2 on phone).
 - Holidays: only from a notified government list. Do not print the order number or source line on the page (order numbers are kept in `chhutti.py`).
 - No "coming soon" labels. Products are listed normally, with the WhatsApp question as the button.
