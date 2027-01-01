@@ -742,3 +742,5 @@ html[lang=en] .mm-aaj b{font-size:19px}
 .menu .mm-ln a[aria-current]{color:#C4510C}
 }
 @media(max-width:350px){.mm-dev img{width:50px;height:50px}.menu .mm-tl a{font-size:16px}.mm-tl span{padding:0 7px 8px}.menu .mm-ach b{font-size:18px}}
+
+@media(max-width:1020px){.btn.wa[data-en="Send a message"]{width:auto;min-width:0;padding-left:26px;padding-right:28px;justify-self:start;align-self:flex-start;flex:0 0 auto}}
