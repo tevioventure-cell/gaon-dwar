@@ -492,3 +492,33 @@ footer.site{padding:26px 0 18px;font-size:14px}footer.site .cols{grid-template-c
 .pil .tag{margin-top:8px!important;border-radius:0!important;letter-spacing:0!important;font-weight:500!important;color:var(--mitti-ink)}
 @media(max-width:800px){.pillars{gap:22px!important}.pil img{aspect-ratio:16/8.5;margin-bottom:8px}.pil h3,.pil.a h3,.pil.b h3,.pil.c h3{font-size:20px!important}.pil .tl{font-size:15px;padding:8px 0;margin-top:0}}
 .page-paper .ln{opacity:1!important}.page-paper{border-radius:0}
+
+/* ---- temple bell buttons ---- */
+:root{--brass:linear-gradient(90deg,#8F5F17,#E9C56C 30%,#FBE7A9 48%,#D9AE4E 66%,#8F5F17)}
+.btn{position:relative;border-radius:26px 26px 2px 2px;border-width:0;padding:15px 32px 17px;transform-origin:50% -9px}
+.btn:not(.ghost)::after{content:"";position:absolute;left:-6px;right:-6px;top:-8px;bottom:-9px;pointer-events:none;background:
+ radial-gradient(circle at 50% 100%,transparent 2.5px,#B98A33 3px 5.5px,transparent 6px) 50% 0/14px 9px no-repeat,
+ radial-gradient(circle at 42% 35%,#FBE7A9,#B98A33 60%,#8F5F17) 50% 100%/0 0 no-repeat,
+ var(--brass) 0 calc(100% - 9px)/100% 5px no-repeat}
+.btn:not(.ghost):not(.wa)::before{content:"";position:absolute;left:50%;bottom:-9px;width:12px;height:9px;margin-left:-6px;border-radius:2px 2px 7px 7px;background:radial-gradient(circle at 40% 30%,#FBE7A9,#C4953D 55%,#8F5F17)}
+.btn.ghost,.pj .btn.ghost{border:1px solid var(--kajal);border-bottom-width:3px;padding:12px 28px}
+.ctas{gap:22px 26px}.ctas .btn:not(.ghost),.pday>.btn,.feature .btn,.lamp .btn{margin-bottom:9px}
+@keyframes bell{0%{transform:rotate(0)}18%{transform:rotate(3.2deg)}38%{transform:rotate(-2.6deg)}58%{transform:rotate(1.6deg)}78%{transform:rotate(-.8deg)}100%{transform:rotate(0)}}
+@media(hover:hover){.btn:not(.ghost):hover{animation:bell .9s ease-out}}
+.btn:not(.ghost):active{animation:bell .5s ease-out}
+.pday>.btn:hover,.pday>.btn:active,.ptoday .btn:hover,.ptoday .btn:active{animation-name:none}
+/* small list buttons: dome only */
+.prod .btn{border-radius:20px 20px 2px 2px;padding:10px 20px;box-shadow:inset 0 -3px 0 #D9AE4E}.prod .btn::after{display:none}
+@media(max-width:800px){.btn{min-height:46px;padding:12px 24px 14px;border-radius:23px 23px 2px 2px}.prod .btn{min-height:42px;padding:8px 16px 10px;border-radius:19px 19px 2px 2px}.btn.ghost,.pj .btn.ghost{padding:10px 20px}.pan-do{gap:10px}.pan-do .btn.ghost{padding:8px 8px}.pday>.btn{width:calc(100% - 12px);margin-left:6px}.ptoday .btn{margin:6px 6px 2px}}
+/* ringing bell on the aarti page */
+.ghanti{position:fixed;right:28px;bottom:28px;z-index:55;width:84px;height:104px;padding:0;border:0;background:none;cursor:pointer;font:inherit;color:var(--kajal);filter:drop-shadow(0 6px 10px rgba(60,35,10,.28))}
+.ghanti svg{width:84px;height:84px;display:block;transform-origin:50% 6%;overflow:visible}.ghanti .cl{transform-origin:50px 62px}
+.ghanti span{display:block;font-size:14px;font-weight:600;line-height:1.4;background:#fff;margin:0 auto;width:max-content;padding:0 10px}
+@keyframes gh{0%{transform:rotate(0)}12%{transform:rotate(20deg)}30%{transform:rotate(-17deg)}48%{transform:rotate(12deg)}66%{transform:rotate(-7deg)}84%{transform:rotate(3deg)}100%{transform:rotate(0)}}
+@keyframes cl{0%{transform:rotate(0)}14%{transform:rotate(-26deg)}32%{transform:rotate(24deg)}52%{transform:rotate(-15deg)}74%{transform:rotate(8deg)}100%{transform:rotate(0)}}
+.ghanti.ring svg{animation:gh 1.3s ease-out}.ghanti.ring .cl{animation:cl 1.3s ease-out}
+.ghanti:focus-visible{outline:2px solid var(--kajal);outline-offset:4px}
+@media(max-width:800px){.ghanti{right:10px;bottom:calc(70px + env(safe-area-inset-bottom));width:68px;height:86px}.ghanti svg{width:66px;height:66px;margin:auto}.ghanti span{font-size:12.5px;padding:0 8px}}
+@media(prefers-reduced-motion:reduce){.btn:hover,.btn:active,.ghanti.ring svg,.ghanti.ring .cl{animation:none!important}}
+@media print{.ghanti{display:none}}
+.btn.wa:not(.ghost)::after{background:radial-gradient(circle at 50% 100%,transparent 2.5px,#B98A33 3px 5.5px,transparent 6px) 50% 0/14px 9px no-repeat,radial-gradient(circle at 50% 32%,#FBE7A9 0,#C4953D 3px,#8F5F17 5px,transparent 5.5px) 50% 100%/14px 9px no-repeat,var(--brass) 0 calc(100% - 9px)/100% 5px no-repeat}
