@@ -68,3 +68,5 @@ Applies to every page of gaondwar.in, and to every new page.
 - Puja and deity pictures on cards carry a kalawa thread and a thin red line (`rekha-do.svg`), not faded edges. Hero photos still melt into the page.
 - Do not write free, price or offer words on a product while no product shows a price.
 - Muhurat section on the Acharya page (`muhurat.py`): one drawing and one WhatsApp link per occasion. Promise no fee, time or date there.
+- A thread is never geometric: it bends, changes thickness, shows strands and stray fibres, and hangs a little between two beads. Neighbouring threads must not repeat the same bend.
+- Month headings are hand-cut blocks with the thread along the foot (`maah-1..3.svg`).
