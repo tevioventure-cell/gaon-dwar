@@ -493,23 +493,6 @@ footer.site{padding:26px 0 18px;font-size:14px}footer.site .cols{grid-template-c
 @media(max-width:800px){.pillars{gap:22px!important}.pil img{aspect-ratio:16/8.5;margin-bottom:8px}.pil h3,.pil.a h3,.pil.b h3,.pil.c h3{font-size:20px!important}.pil .tl{font-size:15px;padding:8px 0;margin-top:0}}
 .page-paper .ln{opacity:1!important}.page-paper{border-radius:0}
 
-/* ---- temple bell buttons ---- */
-:root{--brass:linear-gradient(90deg,#8F5F17,#E9C56C 30%,#FBE7A9 48%,#D9AE4E 66%,#8F5F17)}
-.btn{position:relative;border-radius:26px 26px 2px 2px;border-width:0;padding:15px 32px 17px;transform-origin:50% -9px}
-.btn:not(.ghost)::after{content:"";position:absolute;left:-6px;right:-6px;top:-8px;bottom:-9px;pointer-events:none;background:
- radial-gradient(circle at 50% 100%,transparent 2.5px,#B98A33 3px 5.5px,transparent 6px) 50% 0/14px 9px no-repeat,
- radial-gradient(circle at 42% 35%,#FBE7A9,#B98A33 60%,#8F5F17) 50% 100%/0 0 no-repeat,
- var(--brass) 0 calc(100% - 9px)/100% 5px no-repeat}
-.btn:not(.ghost):not(.wa)::before{content:"";position:absolute;left:50%;bottom:-9px;width:12px;height:9px;margin-left:-6px;border-radius:2px 2px 7px 7px;background:radial-gradient(circle at 40% 30%,#FBE7A9,#C4953D 55%,#8F5F17)}
-.btn.ghost,.pj .btn.ghost{border:1px solid var(--kajal);border-bottom-width:3px;padding:12px 28px}
-.ctas{gap:22px 26px}.ctas .btn:not(.ghost),.pday>.btn,.feature .btn,.lamp .btn{margin-bottom:9px}
-@keyframes bell{0%{transform:rotate(0)}18%{transform:rotate(3.2deg)}38%{transform:rotate(-2.6deg)}58%{transform:rotate(1.6deg)}78%{transform:rotate(-.8deg)}100%{transform:rotate(0)}}
-@media(hover:hover){.btn:not(.ghost):hover{animation:bell .9s ease-out}}
-.btn:not(.ghost):active{animation:bell .5s ease-out}
-.pday>.btn:hover,.pday>.btn:active,.ptoday .btn:hover,.ptoday .btn:active{animation-name:none}
-/* small list buttons: dome only */
-.prod .btn{border-radius:20px 20px 2px 2px;padding:10px 20px;box-shadow:inset 0 -3px 0 #D9AE4E}.prod .btn::after{display:none}
-@media(max-width:800px){.btn{min-height:46px;padding:12px 24px 14px;border-radius:23px 23px 2px 2px}.prod .btn{min-height:42px;padding:8px 16px 10px;border-radius:19px 19px 2px 2px}.btn.ghost,.pj .btn.ghost{padding:10px 20px}.pan-do{gap:10px}.pan-do .btn.ghost{padding:8px 8px}.pday>.btn{width:calc(100% - 12px);margin-left:6px}.ptoday .btn{margin:6px 6px 2px}}
 /* ringing bell on the aarti page */
 .ghanti{position:fixed;right:28px;bottom:28px;z-index:55;width:84px;height:104px;padding:0;border:0;background:none;cursor:pointer;font:inherit;color:var(--kajal);filter:drop-shadow(0 6px 10px rgba(60,35,10,.28))}
 .ghanti svg{width:84px;height:84px;display:block;transform-origin:50% 6%;overflow:visible}.ghanti .cl{transform-origin:50px 62px}
@@ -519,6 +502,16 @@ footer.site{padding:26px 0 18px;font-size:14px}footer.site .cols{grid-template-c
 .ghanti.ring svg{animation:gh 1.3s ease-out}.ghanti.ring .cl{animation:cl 1.3s ease-out}
 .ghanti:focus-visible{outline:2px solid var(--kajal);outline-offset:4px}
 @media(max-width:800px){.ghanti{right:10px;bottom:calc(70px + env(safe-area-inset-bottom));width:68px;height:86px}.ghanti svg{width:66px;height:66px;margin:auto}.ghanti span{font-size:12.5px;padding:0 8px}}
-@media(prefers-reduced-motion:reduce){.btn:hover,.btn:active,.ghanti.ring svg,.ghanti.ring .cl{animation:none!important}}
+@media(prefers-reduced-motion:reduce){.ghanti.ring svg,.ghanti.ring .cl{animation:none!important}}
 @media print{.ghanti{display:none}}
-.btn.wa:not(.ghost)::after{background:radial-gradient(circle at 50% 100%,transparent 2.5px,#B98A33 3px 5.5px,transparent 6px) 50% 0/14px 9px no-repeat,radial-gradient(circle at 50% 32%,#FBE7A9 0,#C4953D 3px,#8F5F17 5px,transparent 5.5px) 50% 100%/14px 9px no-repeat,var(--brass) 0 calc(100% - 9px)/100% 5px no-repeat}
+
+/* ---- buttons: one clean style ---- */
+.btn,.pj .btn{border-radius:8px;border:1px solid transparent;min-height:50px;padding:0 26px;font-size:16px;font-weight:600;line-height:1.3;justify-content:center;transition:background-color .15s,color .15s,border-color .15s}
+.btn:not(.ghost):not(.light),.pj .btn:not(.ghost):not(.light){background:var(--geru);color:#fff}.btn:not(.ghost):not(.light):hover{background:var(--geru-deep)}.btn:not(.ghost):not(.light):active{background:#43100D}
+.btn.light{background:#fff;color:var(--geru)}.btn.light:hover{background:#F6E9E6}
+.btn.ghost,.pj .btn.ghost{background:#fff;border-color:#B9AFA2;color:var(--kajal)}.btn.ghost:hover,.pj .btn.ghost:hover{background:#fff;border-color:var(--geru);color:var(--geru)}
+.ctas{gap:12px}
+.pd-do button,.pbar button,.ychips button,.pcity select{border-radius:8px}.vaar{border-radius:0}
+@media(max-width:800px){.btn,.pj .btn{min-height:46px;padding:0 20px;font-size:15px}.lamp .btn,.feature .btn,.ask .btn,.kits~.ctas .btn{width:100%}.lamp .btn.light{background:var(--geru);color:#fff}
+.prod .btn{min-height:40px;padding:0 16px;font-size:14px;background:#fff!important;color:var(--geru)!important;border-color:var(--geru)}.prod .btn:active{background:#F6E9E6!important}
+.pan-do .btn.ghost{padding:6px 8px;font-size:13.5px}.vaar,.vaar.today{border-radius:8px}.tabs a{border-radius:0}}
