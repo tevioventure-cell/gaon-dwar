@@ -49,3 +49,11 @@ Applies to every page of gaondwar.in, and to every new page.
 
 - Photos never have sharp edges: cards get round corners with edges that dissolve into the page (soft.css); large photos melt into the background.
 - WhatsApp buttons show the logo and a short label, never the number.
+
+## Added 1 Jan 2027
+- Puja steps: always photo beads on a kalawa thread (`ol.steps.kdhaga`), on every puja page.
+- Products: our own real photos on cloth. No drawn or computer-made 3D niches behind products.
+- An aala (niche) is allowed only as Maithili (Madhubani) painting or mandala art: `aala.webp`, drawn by `aala.py`.
+- Where "GaonDwar" stands in a heading, show the real logo in the painted plaque (`.gdl`).
+- Sections melt into each other: no hard lines. No idle space: section padding 34 to 46px on desktop, photos cropped to what matters.
+- Navagraha: nine-square mandal order, Surya in the centre, east at the top, with mantra and samidha in each square.

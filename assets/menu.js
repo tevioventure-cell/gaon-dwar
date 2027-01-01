@@ -11,6 +11,7 @@ function draw(){var en=window.GD&&GD.lang==='en',L=en?E:H,n=new Date(Date.now()+
  s[0].textContent=L.p[4]+dd(i);s[1].textContent=L.m[t[0]]+' '+L.p[v<15?2:3]+', '+(v===14?L.p[0]:v===29?L.p[1]:L.t[v%15]);
  s[2].textContent=x?(x[0]===i?L.p[5]:dd(x[0])+(en?': ':', '))+x[en?2:1]:'';
  [].forEach.call(m.querySelectorAll('.mm-dev a'),function(a){a.classList.toggle('on',a.dataset.d.split(' ').indexOf(''+n.getUTCDay())>=0);});}
+[].forEach.call(document.querySelectorAll('[data-vaar="'+new Date(Date.now()+198e5).getUTCDay()+'"]'),function(l){l.classList.add('on');});
 draw();document.addEventListener('gd:lang',draw);
 function sync(){var o=m.classList.contains('open');document.documentElement.classList.toggle('mm-open',o);if(o)m.scrollTop=0;}
 new MutationObserver(sync).observe(m,{attributes:true,attributeFilter:['class']});
