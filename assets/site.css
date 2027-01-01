@@ -527,3 +527,6 @@ footer.site{padding:26px 0 18px;font-size:14px}footer.site .cols{grid-template-c
 @media(max-width:800px){.rows>div{padding:12px 0}.rows dt{font-size:18px}.rows dd{font-size:15px;line-height:1.6}.prose p{font-size:15.5px}.prose p+p{margin-top:10px}.ach-teaser,.ach-book{grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:start}.ach-teaser .btn,.ach-book .btn{margin-top:12px}.nine li{font-size:15px;padding:8px 0}.nine li::before{width:20px;font-size:17px}.ach img{max-height:none!important}}
 footer.site .cr{font-size:9px;line-height:1.4;opacity:.7;text-decoration:none;min-height:0;padding:0;display:inline}
 @media(max-width:800px){.what.pcards{grid-template-columns:repeat(2,minmax(0,1fr))!important}.what .pcard p{display:block;-webkit-line-clamp:unset;overflow:visible}}
+
+.vfig{margin-bottom:72px}.vfig img{width:100%;height:auto}.vfig figcaption{font-size:12px;color:var(--mitti-ink);margin-top:6px}
+@media(max-width:800px){.vfig{padding:0;margin-bottom:8px}.vfig img{aspect-ratio:4/3;object-fit:cover;object-position:50% 40%}.vfig figcaption{padding:0 16px;font-size:11px;margin-top:4px}.vfig~section .wide{aspect-ratio:3/2!important;object-fit:cover}}
