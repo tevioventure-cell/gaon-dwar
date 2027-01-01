@@ -515,3 +515,15 @@ footer.site{padding:26px 0 18px;font-size:14px}footer.site .cols{grid-template-c
 @media(max-width:800px){.btn,.pj .btn{min-height:46px;padding:0 20px;font-size:15px}.lamp .btn,.feature .btn,.ask .btn,.kits~.ctas .btn{width:100%}.lamp .btn.light{background:var(--geru);color:#fff}
 .prod .btn{min-height:40px;padding:0 16px;font-size:14px;background:#fff!important;color:var(--geru)!important;border-color:var(--geru)}.prod .btn:active{background:#F6E9E6!important}
 .pan-do .btn.ghost{padding:6px 8px;font-size:13.5px}.vaar,.vaar.today{border-radius:8px}.tabs a{border-radius:0}}
+
+/* about + acharya */
+@media(min-width:1021px){.menu a[href*="acharya"]{display:none}}
+.prose p+p{margin-top:16px}.prose p{max-width:36em}
+.rows{border-top:1px solid var(--mitti)}.rows>div{padding:18px 0;border-bottom:1px solid var(--mitti)}.rows dt{font-family:'Tiro',serif;font-size:22px;line-height:1.4}.rows dd{margin:4px 0 0;color:#4b433c;max-width:38em}
+.ach-teaser,.ach-book{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:64px;align-items:center}.ach-teaser img,.ach-book img{width:100%;height:auto}.ach-book img{background:var(--chuna)}.ach-teaser .btn,.ach-book .btn{margin-top:24px}
+.what .pcard img{object-fit:cover;background:#fff}
+.ach img{aspect-ratio:570/730!important;object-fit:cover}
+.nine{list-style:none;counter-reset:n;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:22px;border-top:1px solid var(--mitti)}.nine li{counter-increment:n;padding:11px 0;border-bottom:1px solid var(--mitti)}.nine li::before{content:counter(n);color:var(--geru);font-family:'Tiro',serif;font-size:20px;display:inline-block;width:26px}
+@media(max-width:800px){.rows>div{padding:12px 0}.rows dt{font-size:18px}.rows dd{font-size:15px;line-height:1.6}.prose p{font-size:15.5px}.prose p+p{margin-top:10px}.ach-teaser,.ach-book{grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:start}.ach-teaser .btn,.ach-book .btn{margin-top:12px}.nine li{font-size:15px;padding:8px 0}.nine li::before{width:20px;font-size:17px}.ach img{max-height:none!important}}
+footer.site .cr{font-size:9px;line-height:1.4;opacity:.7;text-decoration:none;min-height:0;padding:0;display:inline}
+@media(max-width:800px){.what.pcards{grid-template-columns:repeat(2,minmax(0,1fr))!important}.what .pcard p{display:block;-webkit-line-clamp:unset;overflow:visible}}
