@@ -22,7 +22,7 @@ function draw(){var en=window.GD&&GD.lang==='en',L=en?E:H,n=new Date(Date.now()+
  [].forEach.call(m.querySelectorAll('.mm-dev a'),function(a){a.classList.toggle('on',a.dataset.d.split(' ').indexOf(''+n.getUTCDay())>=0);});}
 [].forEach.call(document.querySelectorAll('[data-vaar="'+new Date(Date.now()+198e5).getUTCDay()+'"]'),function(l){l.classList.add('on');});
 draw();document.addEventListener('gd:lang',draw);
-function sync(){var o=m.classList.contains('open');if(o)draw();document.documentElement.classList.toggle('mm-open',o);if(o)m.scrollTop=0;}
+function sync(){var o=m.classList.contains('open');if(o)draw();document.documentElement.classList.toggle('mm-open',o);[].forEach.call(document.querySelectorAll('body>button'),function(q){if(o){q.style.setProperty('visibility','hidden','important');q.style.setProperty('opacity','0','important');}else{q.style.removeProperty('visibility');q.style.removeProperty('opacity');}});if(o)m.scrollTop=0;}
 new MutationObserver(sync).observe(m,{attributes:true,attributeFilter:['class']});
 m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('open');bg.setAttribute('aria-expanded','false');}});
 addEventListener('resize',function(){if(innerWidth>1020){m.classList.remove('open');bg.setAttribute('aria-expanded','false');}});
