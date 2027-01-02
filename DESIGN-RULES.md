@@ -89,3 +89,5 @@ Applies to every page of gaondwar.in, and to every new page.
 - Kathas are retold in our own words. No copied text. Traditional texts only when they are old enough to be in the public domain.
 - Dates and times come from our panchang. Fasting pages say who should ask a doctor first.
 - Acharya ji's introduction speaks of 20 years of experience across puja, path, jaap, yagya and muhurat, not of one puja.
+
+- Story rule: the brand story is the village home called Astha, three generations (Dadi, Priti, her daughter) and Acharya ji. The place name is an address, not the focus. The About page is called "हमारी कहानी" / "Our story".
