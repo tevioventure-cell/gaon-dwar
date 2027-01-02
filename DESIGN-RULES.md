@@ -91,3 +91,5 @@ Applies to every page of gaondwar.in, and to every new page.
 - Acharya ji's introduction speaks of 20 years of experience across puja, path, jaap, yagya and muhurat, not of one puja.
 
 - Story rule: the brand story is the village home called Astha, three generations (Dadi, Priti, her daughter) and Acharya ji. The place name is an address, not the focus. The About page is called "हमारी कहानी" / "Our story".
+
+- Never write free (मुफ़्त, निशुल्क, free) anywhere on the site. Say "उपलब्ध है" / "available".
