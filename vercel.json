@@ -42,6 +42,12 @@
     }
   ],
   "trailingSlash": true,
+  "rewrites": [
+    {
+      "source": "/cal/:k([a-z-]+).ics",
+      "destination": "/api/cal?k=:k"
+    }
+  ],
   "headers": [
     {
       "source": "/assets/fonts/(.*)",
