@@ -93,7 +93,7 @@ function setup(){
 }
 function filters(){
   var L=document.querySelector('.ylist');function f(k){L.setAttribute('data-show',k);
-    [].forEach.call(L.querySelectorAll('li'),function(x){var c=x.dataset.c;x.hidden=!(k==='all'||c===k||(k==='big'&&c==='t'));});
+    [].forEach.call(L.querySelectorAll('li'),function(x){var c=x.dataset.c;x.hidden=!(k==='all'||c===k||x.dataset.a===k||(k==='big'&&c==='t'));});
     [].forEach.call(L.querySelectorAll('.ymon'),function(m){m.hidden=!m.querySelector('li:not([hidden])');});
     [].forEach.call(document.querySelectorAll('.ychips button'),function(b){b.setAttribute('aria-pressed',b.dataset.f===k);});
     /* next one coming up, and the month we are in */

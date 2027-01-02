@@ -1057,3 +1057,10 @@ main .pd-p a{background:#fff!important;border:1.5px solid #DDAE55!important;bord
 @media(max-width:350px){.mm .mm-ln a{font-size:13.5px!important}}
 .shr{font-family:'Tiro',serif;font-size:21px;line-height:1.55;color:#7A1E1A;max-width:36em;margin-top:26px!important}.shs{margin-top:6px;color:#5b4636}.shl{margin:0 0 18px}.shl a{white-space:nowrap}
 @media(max-width:800px){.shr{font-size:18px;margin-top:18px!important}.shl{margin:6px 0 12px}}
+
+/* add vrats to the phone calendar */
+.vcal{margin:-4px 0 22px}.vcal>summary{list-style:none;cursor:pointer;width:max-content;max-width:100%}.vcal>summary::-webkit-details-marker{display:none}
+.vc{max-width:760px;padding:20px 0 4px}.vc fieldset{border:0;margin:0 0 16px;padding:0;min-width:0;display:flex;flex-wrap:wrap;gap:4px 22px}.vc legend{padding:0;margin:0 0 6px;font-size:18px;color:#7A1E1A}
+.vc label{display:inline-flex;align-items:center;gap:9px;min-height:40px;font-size:16px;cursor:pointer}.vc input{width:19px;height:19px;margin:0;accent-color:#7A1E1A;flex:none}
+.vc-n{margin:0 0 10px;color:#7A1E1A;font-size:16px}.vc-go{display:flex;flex-wrap:wrap;gap:10px}.vc-go[hidden]{display:none}.vc-h{margin:12px 0 0!important;font-size:14px!important;line-height:1.55;color:#5c4a3d}
+@media(max-width:800px){.vcal{margin:0 0 16px}.vc fieldset{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.vc .vc-r{grid-template-columns:1fr}.vc legend{grid-column:1/-1;font-size:17px}.vc label{font-size:15px}.vc-go .btn{flex:1 1 100%;text-align:center;justify-content:center}}
