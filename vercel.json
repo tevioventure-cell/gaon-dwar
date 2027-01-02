@@ -19,6 +19,26 @@
       "source": "/acharya/",
       "destination": "/acharya-vijaybaruaji/",
       "permanent": true
+    },
+    {
+      "source": "/sourcing",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/sourcing/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/en/sourcing",
+      "destination": "/en/about/",
+      "permanent": true
+    },
+    {
+      "source": "/en/sourcing/",
+      "destination": "/en/about/",
+      "permanent": true
     }
   ],
   "trailingSlash": true,

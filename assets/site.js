@@ -56,13 +56,13 @@
   };
   var CELLS=[
     ['चौकी','cloth','वस्त्र','लाल · पीला · अंगवस्त्र','Chowki','Cloths','red · yellow · angavastra'],
-    ['कलश','vial','गंगाजल','हरिद्वार से · कलावा','Kalash','Gangajal','from Haridwar · kalava'],
+    ['कलश','vial','गंगाजल','कलावा','Kalash','Gangajal','kalava'],
     ['संकल्प','kusha','कुश पवित्री','दो पवित्री','Sankalp','Kusha pavitri','two pavitris'],
     ['गणेश पूजन','powder','रोली · चंदन','तिलक के लिए','Ganesh pujan','Roli · chandan','for tilak'],
     ['आवाहन','card','भगवान का चित्र','पीछे आरती','Aavahan','The Lord\'s picture','aarti on the back'],
-    ['षोडशोपचार','stick','इत्र · जनेऊ','कन्नौज का इत्र · धूप','Shodashopachar','Ittar · janeu','Kannauj ittar · dhoop'],
-    ['हवन','pouch','हवन सामग्री','हाथरस · कंडे · समिधा','Havan','Havan samagri','Hathras · kande · samidha'],
-    ['आरती','diya','दीया','खुर्जा · बत्ती · कपूर','Aarti','Diya','Khurja · wicks · camphor'],
+    ['षोडशोपचार','stick','इत्र · जनेऊ','इत्र · धूप','Shodashopachar','Ittar · janeu','Ittar · dhoop'],
+    ['हवन','pouch','हवन सामग्री','कंडे · समिधा','Havan','Havan samagri','kande · samidha'],
+    ['आरती','diya','दीया','बत्ती · कपूर','Aarti','Diya','wicks · camphor'],
     ['प्रसाद','home','प्रसाद','आपके घर से','Prasad','Prasad','from your home']
   ];
   function L(c,k){var en=GD.lang==='en';return k==='s'?(en?c[4]:c[0]):k==='t'?(en?c[5]:c[2]):(en?c[6]:c[3]);}

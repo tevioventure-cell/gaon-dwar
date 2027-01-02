@@ -1044,3 +1044,6 @@ main .pd-p a{background:#fff!important;border:1.5px solid #DDAE55!important;bord
 @media print{#pl.kprt h3{font-size:12.5pt;margin:8px 0 0;break-after:avoid}#pl.kprt .ekd{font-size:10.5pt;margin:0 0 2px}#pl.kprt ol.chp{font-size:13.5pt;line-height:1.5;list-style:decimal;padding-left:28px;margin:0 0 6px}#pl.kprt ol.chp li{padding:2px 0;break-inside:avoid}#pl.kprt ol.chp li::before{display:none}}
 .rkp,.rkp th,.rkp td{min-width:0!important;white-space:normal!important}.rkp{width:100%!important}.rkp th,.rkp td{padding-right:12px;vertical-align:top}
 .chm+h2,.chg+h2{margin-top:40px}@media(max-width:640px){.rkp th,.rkp td{font-size:15px!important}}
+.rkl{display:inline-block;margin-left:8px;font-size:.88em;color:#7A1E1A;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.mm .mm-ln{display:grid!important;grid-template-columns:auto auto auto auto;justify-content:space-between}.mm .mm-ln a{padding-left:4px!important;padding-right:4px!important;font-size:15px!important;white-space:nowrap;border:0!important;text-align:center}
+@media(max-width:350px){.mm .mm-ln a{font-size:13.5px!important}}
